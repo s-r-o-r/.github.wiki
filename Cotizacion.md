@@ -105,7 +105,16 @@ El costo total del desarrollo propuesto es de **USD 12,000**, distribuidos de la
 
 ---
 
-**8. Contacto**
+**8. Vistas de la App**
+
+### 1. Carga / Intro
+![image](https://github.com/user-attachments/assets/7a248785-5d06-43c1-bd22-42a8e772f9f9)
+![image](https://github.com/user-attachments/assets/3efb4c86-4960-4497-bccf-d6790832af59)
+
+
+---
+
+**9. Contacto**
 
 Para cualquier consulta adicional, por favor contactar a:
 
