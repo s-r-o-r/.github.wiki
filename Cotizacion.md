@@ -108,14 +108,11 @@ El costo total del desarrollo propuesto es de **USD 12,000**, distribuidos de la
 **8. Vistas de la App**
 
 1. Carga / Intro
-![image](https://github.com/user-attachments/assets/7a248785-5d06-43c1-bd22-42a8e772f9f9)
-![image](https://github.com/user-attachments/assets/3efb4c86-4960-4497-bccf-d6790832af59)
-![image](https://github.com/user-attachments/assets/8408de6f-0742-43e4-9648-2bf7f8ddf41c)
-![image](https://github.com/user-attachments/assets/3339a3ee-fd80-426a-985e-506905c1b4c5)
+![image](https://github.com/user-attachments/assets/8f963c60-97d4-4955-b20b-d629a89f135e)
 
 2. Login / Temas
-![image](https://github.com/user-attachments/assets/89053b13-c524-44e0-95f0-6b7744bbdde6)
-![image](https://github.com/user-attachments/assets/9318f676-df41-4c81-aadc-37380792a98a)
+![image](https://github.com/user-attachments/assets/9368a6de-395b-432e-84b8-29d47121c3b2)
+
 
 
 
