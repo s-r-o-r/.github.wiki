@@ -110,14 +110,16 @@ El costo total del desarrollo propuesto es de **USD 12,000**, distribuidos de la
 
 Para cualquier consulta adicional, por favor contactar a:
 
-[Nombre]
-[Correo Electrónico]
-[Teléfono]
+Roy Ruddy Paz Demiquel
+ruddypazd@gmail.com
++59175666929
 
-Agradecemos la oportunidad de presentar esta propuesta y quedamos a disposición para cualquier aclaración.
 
 Atentamente,
 
-[Nombre de la empresa]
-[Firma]
+Nit: 454561021
+Razon Social: Servisofts Srl.
+url: https://servisofts.com
+
+
 
