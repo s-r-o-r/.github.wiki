@@ -100,7 +100,6 @@ El costo total del desarrollo propuesto es de **USD 12,000**, distribuidos de la
 
 **7. Condiciones de la Propuesta**
 
-- Validez de la propuesta: 30 días a partir de la fecha de emisión.
 - Modificaciones adicionales estarán sujetas a un nuevo acuerdo.
 - Se requiere acceso a los sistemas actuales para integración.
 
