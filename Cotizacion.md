@@ -1,8 +1,5 @@
 **Propuesta de Desarrollo de Extranet y Web Service para Gestión de Transporte**
 
-**Fecha:** [Insertar fecha]
-**Cliente:** [Nombre del cliente]
-**Propuesta N°:** [Número de propuesta]
 
 ---
 
