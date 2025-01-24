@@ -113,7 +113,7 @@ El costo total del desarrollo propuesto es de **USD 12,000**, distribuidos de la
 2. Login / Temas
 ![image](https://github.com/user-attachments/assets/9368a6de-395b-432e-84b8-29d47121c3b2)
 
-3. Inicio
+3. Dashboard
 ![Dashboard-1](https://github.com/user-attachments/assets/b60d3be0-bbdb-418f-975d-dc957cded3c2)
 ![Dashboard-2](https://github.com/user-attachments/assets/63a353c2-63b4-42b8-bbff-fbd6ac963525)
 ![Dashboard-3](https://github.com/user-attachments/assets/be7dc2ec-d1fc-4fcb-b216-52c67ff6e34a)
