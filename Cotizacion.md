@@ -5,7 +5,7 @@
 
 **1. Introducción**
 
-En respuesta a las necesidades planteadas por [Nombre del cliente], presentamos la propuesta para el desarrollo de una Extranet y un Web Service para la gestión de transportes. El objetivo es optimizar el seguimiento de expediciones, la gestión de incidencias, la visualización en tiempo real de los servicios y la integración con sistemas de terceros.
+En respuesta a las necesidades planteadas por R.O.R, presentamos la propuesta para el desarrollo de una Extranet y un Web Service para la gestión de transportes. El objetivo es optimizar el seguimiento de expediciones, la gestión de incidencias, la visualización en tiempo real de los servicios y la integración con sistemas de terceros.
 
 ---
 
