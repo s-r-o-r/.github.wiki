@@ -117,13 +117,11 @@ ruddypazd@gmail.com
 +59175666929
 
 
-Atentamente,
+**Atentamente,**
 
-Nit: 454561021
-
-Razon Social: Servisofts Srl.
-
-url: https://servisofts.com
+- Nit: 454561021
+- Razon Social: Servisofts Srl.
+- url: https://servisofts.com
 
 
 
