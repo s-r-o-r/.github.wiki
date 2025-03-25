@@ -82,11 +82,11 @@ El proyecto se desarrollará en un plazo de **16 semanas**, distribuido en las s
 
 **5. Inversión**
 
-El costo total del desarrollo propuesto es de **USD 12,000**, distribuidos de la siguiente manera:
+El costo total del desarrollo propuesto es de **EUR 12,000**, distribuidos de la siguiente manera:
 
-- **Anticipo (30%)**: USD 3,600.
-- **Segunda cuota (40%)**: USD 4,800 al completar la fase 1.
-- **Pago final (30%)**: USD 3,600 al finalizar la implementación.
+- **Anticipo (30%)**: EUR 3,600.
+- **Segunda cuota (40%)**: EUR 4,800 al completar la fase 1.
+- **Pago final (30%)**: EUR 3,600 al finalizar la implementación.
 
 ---
 
