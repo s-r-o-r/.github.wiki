@@ -3,7 +3,9 @@
 ## Manual de uso del sistema.
 
 #### Registro de usuario
+
 Editar usuario, Cambiar contraseña, Eliminar Usuario
+
 
 ![Registrodeusuariof2](https://github.com/user-attachments/assets/dfb89ae9-6692-4228-a2c2-b0310a1a4a25)
 
