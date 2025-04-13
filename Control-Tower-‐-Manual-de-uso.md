@@ -91,7 +91,4 @@ Igual a (=): Muestra solo los registros que coinciden exactamente con una fecha 
 ### Descargar Tabla Excel
 Esta funcionalidad permite a los usuarios descargar los datos de la tabla actual a un archivo Excel (.xlsx) para su posterior análisis o almacenamiento
 
-![DescargaExcel](https://github.com/user-attachments/assets/1b379653-7306-4009-9d9b-97aea1d728eb)
-
-
 ![DescargarTExcel](https://github.com/user-attachments/assets/be11a75e-07d1-4159-9740-1810659c1179)
