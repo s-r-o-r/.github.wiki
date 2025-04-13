@@ -4,10 +4,8 @@
 
 #### Registro de usuario
 
-![Registrodeusuariof2](https://github.com/user-attachments/assets/52a782d0-d97a-4746-9671-0bbd86f16727)
+![RegistrodeUsuariosf3](https://github.com/user-attachments/assets/dea5b1a4-1ae3-4efc-ac24-3c7172e2cf9e)
 
-
-#### Editar usuario, Cambiar contraseña, Eliminar Usuario
 
 #### Recuperar Codigo
 ![Recuperarcodigo](https://github.com/user-attachments/assets/6d2efb21-7cdf-4944-b635-a233dd7ea894)
