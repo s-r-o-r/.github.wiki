@@ -16,7 +16,9 @@
 
 
 #### Modificar Roles del Usuario
-![AdministrarRoles](https://github.com/user-attachments/assets/d0c747cc-6126-43ed-aeb4-19102c17c698)
+
+![ModificarRoles](https://github.com/user-attachments/assets/ffd3b324-308f-4240-8019-6ef8788c0063)
+
 
 #### Usuario
 ![Usuarios](https://github.com/user-attachments/assets/fc9059f4-8d46-49ab-a506-7a6c4bd4d61b)
