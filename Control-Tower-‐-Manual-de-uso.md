@@ -43,6 +43,8 @@ Una vez creado un rol, se puede asignar a uno o más usuarios. Desde esta pantal
 
 ### Editar Usuario, Cambiar contraseña, Eliminar Usuario
 
+El sistema permite gestionar los usuarios registrados. Desde esta pantalla se puede editar la información del usuario, cambiar su contraseña o eliminarlo en caso de que ya no deba tener acceso al sistema.
+
 ![Usuario2](https://github.com/user-attachments/assets/3ac42ef2-a9ea-4fb9-bcb2-40d521574c86)
 
 ## Uso de la tabla
