@@ -10,7 +10,7 @@
 
 ![ReciuperarContraseña](https://github.com/user-attachments/assets/34cd2e5c-f6b6-4191-a92f-88153dc166a6)
 
-#### Modo Claro
+#### Cambiar Tema de Colores
 
 ![ModoOScuro](https://github.com/user-attachments/assets/9f958589-d6f2-4e90-9995-da1bbfa4ee18)
 
