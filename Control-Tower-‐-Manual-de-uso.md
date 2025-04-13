@@ -56,6 +56,15 @@ El sistema permite gestionar los usuarios registrados. Desde esta pantalla se pu
 
 
 ### Ordenar Ascendente y Descendente
+Ordenar en forma ascendente y descendente
+Esta funcionalidad permite organizar los datos de una tabla según los valores de una columna específica, facilitando la búsqueda y análisis de información. El ordenamiento puede realizarse de manera:
+
+Ascendente (A-Z o 0-9): Los registros se organizan desde el valor más bajo al más alto, útil para visualizar datos en orden cronológico, alfabético o por menor valor numérico.
+
+Descendente (Z-A o 9-0): Los registros se ordenan desde el valor más alto al más bajo, permitiendo identificar rápidamente los datos más recientes, relevantes o con mayor peso.
+
+El usuario puede activar esta función haciendo clic sobre el encabezado de la columna correspondiente. Al hacerlo, el sistema alterna entre orden ascendente, descendente y el orden original (si aplica), brindando una experiencia de navegación más eficiente y personalizada.
+
 ![BuscarDescendenteAscendente](https://github.com/user-attachments/assets/ebb1cdbc-cf6d-4d8f-a370-c03fcb952864)
 
 ### Quitar Columna
