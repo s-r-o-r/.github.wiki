@@ -21,7 +21,11 @@
 
 
 #### Usuario
-![Usuarios](https://github.com/user-attachments/assets/fc9059f4-8d46-49ab-a506-7a6c4bd4d61b)
+
+#### Editar Usuario, Cambiar contraseña, Eliminar Usuario
+
+![Usuario2](https://github.com/user-attachments/assets/3ac42ef2-a9ea-4fb9-bcb2-40d521574c86)
+
 
 #### Buscar en tabla
 ![Buscar en tabla](https://github.com/user-attachments/assets/42b8f22e-c583-4289-b771-011a885d9468)
