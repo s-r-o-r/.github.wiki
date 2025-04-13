@@ -7,7 +7,12 @@
 ![RegistrodeUsuariosf3](https://github.com/user-attachments/assets/dea5b1a4-1ae3-4efc-ac24-3c7172e2cf9e)
 
 ### Recuperar Contraseña
+-Ingresar al sistema y hacer clic en “¿Olvidaste tu contraseña?”.
+-Introducir el correo electrónico registrado.
+-Revisar el correo y abrir el enlace de recuperación recibido.
+-Escribir una nueva contraseña segura y confirmarla.
 
+Acceder nuevamente al sistema con la nueva contraseña.
 ![ReciuperarContraseña](https://github.com/user-attachments/assets/34cd2e5c-f6b6-4191-a92f-88153dc166a6)
 
 
