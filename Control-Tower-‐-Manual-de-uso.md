@@ -1,5 +1,7 @@
 # Control Tower - Manual de uso del sistema.
 
+`NOTA`: Los gif en este documento miden ( 1000px W x 920px H )
+
 ## Crea tu usuario
 
 ### Registro de usuario
