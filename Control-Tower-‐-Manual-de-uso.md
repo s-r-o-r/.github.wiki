@@ -18,6 +18,8 @@ Cuando una persona quiere usar el sistema debe crear su usuario desde el registr
 
 ### Creación, configuración del rol y sus permisos
 
+Cuando un administrador quiere definir los accesos dentro del sistema, debe crear un rol. Cada rol representa un conjunto de permisos específicos que determinan qué acciones puede realizar un usuario. Desde esta vista se configuran los permisos disponibles para cada módulo o funcionalidad del sistema.
+
 ![Crear Rol 3](https://github.com/user-attachments/assets/29f636a6-437b-4fda-a7d9-4582aa1e7ad6)
 
 ### Modificar Roles del Usuario
