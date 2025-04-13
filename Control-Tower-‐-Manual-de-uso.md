@@ -10,7 +10,6 @@ Cuando una persona quiere usar el sistema debe crear su usuario desde el registr
 
 ### Recuperar Contraseña
 
-![ReciuperarContraseña](https://github.com/user-attachments/assets/34cd2e5c-f6b6-4191-a92f-88153dc166a6)
 
 Paso 1:
 Haz clic en "¿Olvidaste tu contraseña?" en la pantalla de inicio de sesión.
@@ -25,6 +24,9 @@ Paso 4:
 Haz clic en el enlace, crea una nueva contraseña segura y confírmala.
 ¡Listo!
 Vuelve al sistema e inicia sesión con tu nueva contraseña.
+
+
+![ReciuperarContraseña](https://github.com/user-attachments/assets/34cd2e5c-f6b6-4191-a92f-88153dc166a6)
 
 
 ## Roles, permisos y usuarios.
