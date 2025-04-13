@@ -45,7 +45,10 @@
 ![Ordenarporfecha2](https://github.com/user-attachments/assets/bb0d5851-c5ca-42e0-b027-4801f9bd4d74)
 
 #### Descargar Tabla Excel
-![DescargarTablaExcel](https://github.com/user-attachments/assets/8582679f-3125-4d76-ae5a-ff8c0b8d3ee9)
+
+![DescargaExcel](https://github.com/user-attachments/assets/1b379653-7306-4009-9d9b-97aea1d728eb)
 
 #### Modo Claro
-![Modoclaro](https://github.com/user-attachments/assets/ca27f0d3-26f4-40be-abec-d871226dc880)
+
+![ModoOScuro](https://github.com/user-attachments/assets/9f958589-d6f2-4e90-9995-da1bbfa4ee18)
+
