@@ -8,7 +8,8 @@
 
 #### Recuperar Contraseña
 
-![Uploading ReciuperarContraseña.gif…]()
+![ReciuperarContraseña](https://github.com/user-attachments/assets/34cd2e5c-f6b6-4191-a92f-88153dc166a6)
+
 
 #### Crear Rol 
 ![CrearRol](https://github.com/user-attachments/assets/5f5cc5a0-f77c-4cf5-8328-91a1324c813c)
