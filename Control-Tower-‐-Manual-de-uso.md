@@ -52,6 +52,8 @@ El sistema permite gestionar los usuarios registrados. Desde esta pantalla se pu
 ## Uso de la tabla
 
 ### Buscar en tabla 
+Esta función permite filtrar y localizar rápidamente registros dentro de una tabla utilizando como criterio el nombre del usuario u otra entidad. Al ingresar uno o más caracteres en el campo de búsqueda, el sistema muestra únicamente las filas que contienen coincidencias con el texto ingresado, ya sea de forma exacta o parcial.
+
 ![Buscarentabla2](https://github.com/user-attachments/assets/e38912e4-5f1e-4f88-b356-b0c70886b775)
 
 
