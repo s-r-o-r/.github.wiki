@@ -32,7 +32,9 @@
 
 
 #### Ordenar Ascendente y Descendente
-![OrdenarAscendenteyDescendencia](https://github.com/user-attachments/assets/c0858d5d-828a-48c2-bf20-e95bb7af2594)
+
+![BuscarDescendenteAscendente](https://github.com/user-attachments/assets/ebb1cdbc-cf6d-4d8f-a370-c03fcb952864)
+
 
 #### Quitar Columna
 ![Quitarcolumna](https://github.com/user-attachments/assets/52587225-7ebf-4d8e-b09b-fcb6f2a2b2d7)
