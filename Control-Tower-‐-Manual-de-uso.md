@@ -3,7 +3,9 @@
 ## Manual de uso del sistema.
 
 #### Registro de usuario
-![Registrodeusuariof1](https://github.com/user-attachments/assets/003784f7-f1cc-4d6a-87ab-cadfc03c745b)
+Editar usuario, Cambiar contraseña, Eliminar Usuario
+![Registrodeusuariof2](https://github.com/user-attachments/assets/dfb89ae9-6692-4228-a2c2-b0310a1a4a25)
+
 
 #### Recuperar Codigo
 ![Recuperarcodigo](https://github.com/user-attachments/assets/6d2efb21-7cdf-4944-b635-a233dd7ea894)
