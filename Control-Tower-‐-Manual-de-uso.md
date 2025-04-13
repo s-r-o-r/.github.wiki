@@ -28,6 +28,7 @@
 
 
 #### Buscar en tabla
+
 ![Buscarentabla2](https://github.com/user-attachments/assets/e38912e4-5f1e-4f88-b356-b0c70886b775)
 
 
@@ -35,9 +36,8 @@
 
 ![BuscarDescendenteAscendente](https://github.com/user-attachments/assets/ebb1cdbc-cf6d-4d8f-a370-c03fcb952864)
 
-
 #### Quitar Columna
-![Quitarcolumna](https://github.com/user-attachments/assets/52587225-7ebf-4d8e-b09b-fcb6f2a2b2d7)
+![QuitarColumna2](https://github.com/user-attachments/assets/6bf74836-dfbe-45b5-a304-4194cae59300)
 
 #### Ordenar por Fecha
 ![Ordenarporfecha](https://github.com/user-attachments/assets/974ad375-dbf7-4b48-bd90-ab875f24e6e0)
