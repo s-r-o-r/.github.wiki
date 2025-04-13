@@ -37,10 +37,12 @@
 ![BuscarDescendenteAscendente](https://github.com/user-attachments/assets/ebb1cdbc-cf6d-4d8f-a370-c03fcb952864)
 
 #### Quitar Columna
+
 ![QuitarColumna2](https://github.com/user-attachments/assets/6bf74836-dfbe-45b5-a304-4194cae59300)
 
 #### Ordenar por Fecha
-![Ordenarporfecha](https://github.com/user-attachments/assets/974ad375-dbf7-4b48-bd90-ab875f24e6e0)
+
+![Ordenarporfecha2](https://github.com/user-attachments/assets/bb0d5851-c5ca-42e0-b027-4801f9bd4d74)
 
 #### Descargar Tabla Excel
 ![DescargarTablaExcel](https://github.com/user-attachments/assets/8582679f-3125-4d76-ae5a-ff8c0b8d3ee9)
