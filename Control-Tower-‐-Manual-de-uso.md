@@ -6,9 +6,9 @@
 
 ![RegistrodeUsuariosf3](https://github.com/user-attachments/assets/dea5b1a4-1ae3-4efc-ac24-3c7172e2cf9e)
 
+#### Recuperar Contraseña
 
-#### Recuperar Codigo
-![Recuperarcodigo](https://github.com/user-attachments/assets/6d2efb21-7cdf-4944-b635-a233dd7ea894)
+![Uploading ReciuperarContraseña.gif…]()
 
 #### Crear Rol 
 ![CrearRol](https://github.com/user-attachments/assets/5f5cc5a0-f77c-4cf5-8328-91a1324c813c)
