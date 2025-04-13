@@ -10,8 +10,12 @@
 
 ![ReciuperarContraseña](https://github.com/user-attachments/assets/34cd2e5c-f6b6-4191-a92f-88153dc166a6)
 
+#### Modo Claro
 
-#### Crear Rol 
+![ModoOScuro](https://github.com/user-attachments/assets/9f958589-d6f2-4e90-9995-da1bbfa4ee18)
+
+#### Creación, configuración del rol y sus permisos
+
 ![Crear Rol 3](https://github.com/user-attachments/assets/29f636a6-437b-4fda-a7d9-4582aa1e7ad6)
 
 
@@ -19,15 +23,12 @@
 
 ![ModificarRoles](https://github.com/user-attachments/assets/ffd3b324-308f-4240-8019-6ef8788c0063)
 
-
-#### Usuario
-
 #### Editar Usuario, Cambiar contraseña, Eliminar Usuario
 
 ![Usuario2](https://github.com/user-attachments/assets/3ac42ef2-a9ea-4fb9-bcb2-40d521574c86)
 
-
-#### Buscar en tabla
+###  Uso de la Tabla
+#### Buscar en tabla 
 
 ![Buscarentabla2](https://github.com/user-attachments/assets/e38912e4-5f1e-4f88-b356-b0c70886b775)
 
@@ -47,8 +48,3 @@
 #### Descargar Tabla Excel
 
 ![DescargaExcel](https://github.com/user-attachments/assets/1b379653-7306-4009-9d9b-97aea1d728eb)
-
-#### Modo Claro
-
-![ModoOScuro](https://github.com/user-attachments/assets/9f958589-d6f2-4e90-9995-da1bbfa4ee18)
-
