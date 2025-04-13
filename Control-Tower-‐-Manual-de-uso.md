@@ -37,6 +37,8 @@ Cuando un administrador quiere definir los accesos dentro del sistema, debe crea
 
 ### Modificar Roles del Usuario
 
+Una vez creado un rol, se puede asignar a uno o más usuarios. Desde esta pantalla el administrador puede cambiar los roles asignados a cada usuario según sus funciones en la empresa o proyecto.
+
 ![ModificarRoles](https://github.com/user-attachments/assets/ffd3b324-308f-4240-8019-6ef8788c0063)
 
 ### Editar Usuario, Cambiar contraseña, Eliminar Usuario
