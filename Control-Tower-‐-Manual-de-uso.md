@@ -70,10 +70,23 @@ El usuario puede activar esta función haciendo clic sobre el encabezado de la c
 ![BuscarDescendenteAscendente](https://github.com/user-attachments/assets/ebb1cdbc-cf6d-4d8f-a370-c03fcb952864)
 
 ### Quitar Columna
+Quitar columnas de la tabla
+Esta funcionalidad permite al usuario ocultar una o varias columnas de la tabla con el fin de personalizar la visualización de los datos. Al quitar columnas innecesarias o irrelevantes para la consulta actual, se mejora la legibilidad de la información y se optimiza el espacio en pantalla.
+
 ![QuitarColumna2](https://github.com/user-attachments/assets/6bf74836-dfbe-45b5-a304-4194cae59300)
 
 ### Ordenar por Fecha
+
+Esta función permite organizar o filtrar la tabla en orden ascendente (de la fecha más antigua a la más reciente) o descendente (de la fecha más reciente a la más antigua), facilitando el análisis cronológico de los datos.
+
+El sistema admite la aplicación de filtros utilizando operadores como:
+Mayor que (>): Muestra los registros posteriores a una fecha específica.
+Menor que (<): Muestra los registros anteriores a una fecha específica.
+Igual a (=): Muestra solo los registros que coinciden exactamente con una fecha dada.
+
 ![Ordenarporfecha2](https://github.com/user-attachments/assets/bb0d5851-c5ca-42e0-b027-4801f9bd4d74)
 
 ### Descargar Tabla Excel
+Esta funcionalidad permite a los usuarios descargar los datos de la tabla actual a un archivo Excel (.xlsx) para su posterior análisis o almacenamiento
+
 ![DescargaExcel](https://github.com/user-attachments/assets/1b379653-7306-4009-9d9b-97aea1d728eb)
