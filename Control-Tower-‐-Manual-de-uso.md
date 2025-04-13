@@ -12,7 +12,8 @@
 
 
 #### Crear Rol 
-![CrearRol](https://github.com/user-attachments/assets/5f5cc5a0-f77c-4cf5-8328-91a1324c813c)
+![Crear Rol 3](https://github.com/user-attachments/assets/29f636a6-437b-4fda-a7d9-4582aa1e7ad6)
+
 
 #### Modificar Roles del Usuario
 ![AdministrarRoles](https://github.com/user-attachments/assets/d0c747cc-6126-43ed-aeb4-19102c17c698)
