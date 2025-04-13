@@ -28,7 +28,8 @@
 
 
 #### Buscar en tabla
-![Buscar en tabla](https://github.com/user-attachments/assets/42b8f22e-c583-4289-b771-011a885d9468)
+![Buscarentabla2](https://github.com/user-attachments/assets/e38912e4-5f1e-4f88-b356-b0c70886b775)
+
 
 #### Ordenar Ascendente y Descendente
 ![OrdenarAscendenteyDescendencia](https://github.com/user-attachments/assets/c0858d5d-828a-48c2-bf20-e95bb7af2594)
