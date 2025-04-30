@@ -123,11 +123,20 @@ Total | $[XX]
 [Teléfono]<br data-start="3517" data-end="3520">
 [Correo electrónico]</p>
 
+## SITIO WEB
+
 <img src="https://github.com/user-attachments/assets/1efc8427-d312-48cf-ac69-a0fd5e7d64fa" alt="Descripción"  height=" 727" width="360"/>
-<img src="https://github.com/user-attachments/assets/083ce7bd-338d-469a-963f-69dfa35e1364" alt="Descripción"  height=" 727" width="360"/> 
-<img src="https://github.com/user-attachments/assets/0f38053a-de09-4723-8b24-637a1638f8f6" alt="Descripción"  height=" 727" width="360"/>
+<img src="https://github.com/user-attachments/assets/462d5aad-6bf2-4aa2-be1f-5cb08b7477f8" alt="Descripción"  height=" 727" width="360"/>
+<img src="https://github.com/user-attachments/assets/4cfa94f5-713b-4a1b-a8ce-1bda81321622" alt="Descripción"  height=" 727" width="360"/>
 
 
+
+
+
+## APP MOBILE
+
+
+<img src="https://github.com/user-attachments/assets/4b17b7ab-243b-4f70-8df7-d1a221c0a5bf" alt="Descripción"  height=" 727" width="360"/> <img src="https://github.com/user-attachments/assets/5837ee30-5593-4727-b380-7b5a1cbdc37c" alt="Descripción"  height=" 727" width="360"/>
 
 
 
