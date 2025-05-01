@@ -2,126 +2,330 @@
 
 ![image](https://github.com/user-attachments/assets/ca0a0031-162a-4ad0-98ff-bf3abca3f4c7)
 
-<p data-start="274" data-end="348" class=""><strong data-start="274" data-end="348">Cotización de Desarrollo de Software para Torre de Control de Camiones</strong></p>
-<p data-start="350" data-end="368" class=""><strong data-start="350" data-end="359">Fecha</strong>: [Fecha]</p>
-<p data-start="370" data-end="539" class=""><strong data-start="370" data-end="381">Cliente</strong>: [Nombre de la Empresa]<br data-start="405" data-end="408">
-<strong data-start="408" data-end="420">Contacto</strong>: [Nombre del contacto]<br data-start="443" data-end="446">
-<strong data-start="446" data-end="458">Teléfono</strong>: [Número de contacto]<br data-start="480" data-end="483">
-<strong data-start="483" data-end="505">Correo electrónico</strong>: [Correo electrónico de contacto]</p>
-<p data-start="541" data-end="950" class=""><strong data-start="541" data-end="569">Descripción del Proyecto</strong>:<br data-start="570" data-end="573">
-Desarrollo de un software integral para la gestión de la torre de control de camiones, que permita coordinar de manera eficiente la entrada y salida de vehículos, gestionar rutas, asignación de carga y optimización de recursos. El sistema proporcionará un monitoreo en tiempo real y contará con módulos de administración, reportes y alertas para mejorar la operación logística.</p>
-<p data-start="952" data-end="977" class=""><strong data-start="952" data-end="976">Alcance del Proyecto</strong>:</p>
-<ol data-start="979" data-end="2312">
-<li data-start="979" data-end="1180" class="">
-<p data-start="982" data-end="1017" class=""><strong data-start="982" data-end="1015">Análisis y Diseño del Sistema</strong></p>
-<ul data-start="1021" data-end="1180">
-<li data-start="1021" data-end="1099" class="">
-<p data-start="1023" data-end="1099" class="">Reunión inicial con stakeholders para comprender los procesos y necesidades.</p>
-</li>
-<li data-start="1103" data-end="1180" class="">
-<p data-start="1105" data-end="1180" class="">Diseño de la arquitectura del software y especificación de funcionalidades.</p>
-</li>
-</ul>
-</li>
-<li data-start="1182" data-end="1743" class="">
-<p data-start="1185" data-end="1219" class=""><strong data-start="1185" data-end="1218">Desarrollo de Funcionalidades</strong>:</p>
-<ul data-start="1223" data-end="1743">
-<li data-start="1223" data-end="1319" class="">
-<p data-start="1225" data-end="1319" class=""><strong data-start="1225" data-end="1258">Módulo de Gestión de Camiones</strong>: Registro, seguimiento y control de camiones en tiempo real.</p>
-</li>
-<li data-start="1323" data-end="1404" class="">
-<p data-start="1325" data-end="1404" class=""><strong data-start="1325" data-end="1355">Módulo de Gestión de Rutas</strong>: Asignación y optimización de rutas de camiones.</p>
-</li>
-<li data-start="1408" data-end="1491" class="">
-<p data-start="1410" data-end="1491" class=""><strong data-start="1410" data-end="1440">Módulo de Gestión de Carga</strong>: Administración de cargas y asignación a camiones.</p>
-</li>
-<li data-start="1495" data-end="1597" class="">
-<p data-start="1497" data-end="1597" class=""><strong data-start="1497" data-end="1535">Módulo de Monitoreo en Tiempo Real</strong>: Visualización de ubicación de camiones y estado de la carga.</p>
-</li>
-<li data-start="1601" data-end="1743" class="">
-<p data-start="1603" data-end="1743" class=""><strong data-start="1603" data-end="1635">Módulo de Reportes y Alertas</strong>: Generación de reportes de actividad, eficiencia de rutas, tiempos de espera y alertas de eventos críticos.</p>
-</li>
-</ul>
-</li>
-<li data-start="1745" data-end="2078" class="">
-<p data-start="1748" data-end="1775" class=""><strong data-start="1748" data-end="1774">Tecnologías Utilizadas</strong>:</p>
-<ul data-start="1779" data-end="2078">
-<li data-start="1779" data-end="1853" class="">
-<p data-start="1781" data-end="1853" class="">Backend: [Lenguajes y frameworks seleccionados, ej. Java, Node.js, etc.]</p>
-</li>
-<li data-start="1857" data-end="1922" class="">
-<p data-start="1859" data-end="1922" class="">Frontend: [Tecnologías seleccionadas, ej. React, Angular, etc.]</p>
-</li>
-<li data-start="1926" data-end="1997" class="">
-<p data-start="1928" data-end="1997" class="">Base de datos: [Tecnología seleccionada, ej. PostgreSQL, MySQL, etc.]</p>
-</li>
-<li data-start="2001" data-end="2078" class="">
-<p data-start="2003" data-end="2078" class="">Integraciones: [APIs externas necesarias, ej. GPS, sistemas de carga, etc.]</p>
-</li>
-</ul>
-</li>
-<li data-start="2080" data-end="2286" class="">
-<p data-start="2083" data-end="2104" class=""><strong data-start="2083" data-end="2103">Plazo de Entrega</strong>:</p>
-<ul data-start="2108" data-end="2286">
-<li data-start="2108" data-end="2140" class="">
-<p data-start="2110" data-end="2140" class="">Análisis y Diseño: [X semanas]</p>
-</li>
-<li data-start="2144" data-end="2188" class="">
-<p data-start="2146" data-end="2188" class="">Desarrollo de funcionalidades: [X semanas]</p>
-</li>
-<li data-start="2192" data-end="2237" class="">
-<p data-start="2194" data-end="2237" class="">Pruebas y puesta en producción: [X semanas]</p>
-</li>
-<li data-start="2241" data-end="2286" class="">
-<p data-start="2243" data-end="2286" class="">Total estimado de tiempo: [X semanas/meses]</p>
-</li>
-</ul>
-</li>
-<li data-start="2288" data-end="2312" class="">
-<p data-start="2291" data-end="2312" class=""><strong data-start="2291" data-end="2311">Costos Estimados</strong>:</p>
-</li>
-</ol>
-<div class="group pointer-events-none relative flex justify-center *:pointer-events-auto"><span class="pointer-events-none absolute start-full top-4 z-10 hidden h-full w-fit ps-2 md:block" data-state="closed"><button class="hover:bg-token-main-surface-secondary text-token-text-secondary pointer-events-auto rounded-lg px-1 py-1 opacity-0 transition-opacity duration-200 group-focus-within:opacity-100 group-hover:opacity-100"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-md-heavy"><path fill-rule="evenodd" clip-rule="evenodd" d="M7 5C7 3.34315 8.34315 2 10 2H19C20.6569 2 22 3.34315 22 5V14C22 15.6569 20.6569 17 19 17H17V19C17 20.6569 15.6569 22 14 22H5C3.34315 22 2 20.6569 2 19V10C2 8.34315 3.34315 7 5 7H7V5ZM9 7H14C15.6569 7 17 8.34315 17 10V15H19C19.5523 15 20 14.5523 20 14V5C20 4.44772 19.5523 4 19 4H10C9.44772 4 9 4.44772 9 5V7ZM5 9C4.44772 9 4 9.44772 4 10V19C4 19.5523 4.44772 20 5 20H14C14.5523 20 15 19.5523 15 19V10C15 9.44772 14.5523 9 14 9H5Z" fill="currentColor"></path></svg></button></span><div class="tableContainer horzScrollShadows relative">
-Servicio | Costo (USD)
--- | --
-Análisis y Diseño | $[XX]
-Desarrollo de Software | $[XX]
-Pruebas y Ajustes | $[XX]
-Capacitación y Documentación | $[XX]
-Soporte Técnico (X meses) | $[XX]
-Total | $[XX]
 
-</div></div>
-<p data-start="2771" data-end="2795" class=""><strong data-start="2771" data-end="2794">Condiciones de Pago</strong>:</p>
-<ul data-start="2796" data-end="2949">
-<li data-start="2796" data-end="2829" class="">
-<p data-start="2798" data-end="2829" class=""><strong data-start="2798" data-end="2805">50%</strong> al inicio del proyecto.</p>
+<h3><strong>Propuesta Integral de Plataforma de Gestión de Transporte + App Móvil para Choferes</strong></h3>
+<hr>
+<p><strong>1. Introducción</strong></p>
+<p>Servisofts Srl. presenta esta propuesta para el desarrollo de una <strong>plataforma web de gestión logística (Control Tower)</strong> y una <strong>app móvil para choferes</strong>, con funcionalidades de rastreo, edición de datos, integración con Microsoft Dynamics y envío de notificaciones por SMS. Esta solución está orientada a mejorar la trazabilidad, control y eficiencia en las operaciones logísticas de <strong>Hijolusa</strong>.</p>
+<hr>
+<p><strong>2. Alcance del Proyecto</strong></p>
+<hr>
+<p><strong>2.1. Plataforma Web (Control Tower)</strong></p>
+<ul>
+<li>
+<p>Dashboard general con estado de expediciones en tiempo real.</p>
 </li>
-<li data-start="2830" data-end="2890" class="">
-<p data-start="2832" data-end="2890" class=""><strong data-start="2832" data-end="2839">30%</strong> tras la entrega de la primera versión del sistema.</p>
+<li>
+<p>Visualización en mapas de origen, destino, ruta y ubicación actual.</p>
 </li>
-<li data-start="2891" data-end="2949" class="">
-<p data-start="2893" data-end="2949" class=""><strong data-start="2893" data-end="2900">20%</strong> al finalizar las pruebas y puesta en producción.</p>
+<li>
+<p>Gestión de transportistas, conductores, tractoras y remolques.</p>
+</li>
+<li>
+<p>Módulo de incidencias con clasificación y seguimiento.</p>
+</li>
+<li>
+<p>Edición de datos logísticos con historial.</p>
+</li>
+<li>
+<p>Alertas visuales por tiempos de carga/descarga.</p>
+</li>
+<li>
+<p>Control de acceso y permisos por usuario y rol.</p>
 </li>
 </ul>
-<p data-start="2951" data-end="2961" class=""><strong data-start="2951" data-end="2960">Notas</strong>:</p>
-<ul data-start="2962" data-end="3428">
-<li data-start="2962" data-end="3091" class="">
-<p data-start="2964" data-end="3091" class="">Los plazos y costos son aproximados y pueden variar según cambios en los requisitos del proyecto o en los recursos disponibles.</p>
+<hr>
+<p><strong>2.2. Integración con Microsoft Dynamics 365</strong></p>
+<ul>
+<li>
+<p>Interfaz directa con el ERP para consultar y actualizar información de órdenes, estados y recursos.</p>
 </li>
-<li data-start="3092" data-end="3274" class="">
-<p data-start="3094" data-end="3274" class="">Este presupuesto incluye el desarrollo de las funcionalidades mencionadas. Cualquier funcionalidad adicional o cambio significativo en el alcance será cotizado de manera adicional.</p>
+<li>
+<p>Conexión mediante API REST o DataVerse según disponibilidad.</p>
 </li>
-<li data-start="3275" data-end="3428" class="">
-<p data-start="3277" data-end="3428" class="">El soporte técnico incluye [X] horas de atención durante [X] meses tras la entrega. Después de ese período, se aplicarán tarifas por horas adicionales.</p>
+<li>
+<p>Mecanismos de validación, logging y reintento ante errores.</p>
+</li>
+<li>
+<p>Procesamiento de eventos en tiempo real o por lotes.</p>
 </li>
 </ul>
-<p data-start="3430" data-end="3440" class=""><strong data-start="3430" data-end="3439">Firma</strong>:</p>
-<p data-start="3442" data-end="3540" class="">[Nombre del responsable]<br data-start="3466" data-end="3469">
-[Posición]<br data-start="3479" data-end="3482">
-[Nombre de tu empresa]<br data-start="3504" data-end="3507">
-[Teléfono]<br data-start="3517" data-end="3520">
-[Correo electrónico]</p>
+<hr>
+<p><strong>2.3. Envío de SMS Automáticos</strong></p>
+<ul>
+<li>
+<p>Configuración de plantillas de mensaje por tipo de evento (carga, descarga, retraso, incidencia).</p>
+</li>
+<li>
+<p>Conexión con proveedores como Twilio, Nexmo o alternativa local.</p>
+</li>
+<li>
+<p>Registro de mensajes enviados y su estado.</p>
+</li>
+</ul>
+<hr>
+<p><strong>2.4. App Móvil para Choferes (Android/iOS)</strong></p>
+<ul>
+<li>
+<p>Rastreo GPS en segundo plano con intervalos configurables.</p>
+</li>
+<li>
+<p>Inicio y cierre de jornada.</p>
+</li>
+<li>
+<p>Envío de entregas, fotos y comentarios.</p>
+</li>
+<li>
+<p>Registro de incidencias desde el móvil con ubicación y evidencia.</p>
+</li>
+<li>
+<p>Recepción de instrucciones y mensajes desde la plataforma.</p>
+</li>
+<li>
+<p>Diseño optimizado para mínima interacción durante la conducción.</p>
+</li>
+</ul>
+<hr>
+<p><strong>2.5. Integración con Sistemas GPS Externos (Opcional)</strong></p>
+<ul>
+<li>
+<p>Compatible con sistemas como Fieldeas, Gesinflot u otros mediante API.</p>
+</li>
+<li>
+<p>Visualización en el dashboard central si se autoriza conexión.</p>
+</li>
+<li>
+<p>Fase inicial de análisis de compatibilidad incluida.</p>
+</li>
+</ul>
+<hr>
+<p><strong>3. Metodología</strong></p>
+<ul>
+<li>
+<p>Enfoque ágil con entregas funcionales cada 2 semanas.</p>
+</li>
+<li>
+<p>Validación continua con el equipo de Hijolusa.</p>
+</li>
+<li>
+<p>Documentación completa y acompañamiento en pruebas.</p>
+</li>
+</ul>
+<hr>
+<p><strong>4. Cronograma Estimado</strong></p>
+<p>Duración total: <strong>20 semanas</strong></p>
+
+Fase | Actividad | Duración
+-- | -- | --
+1 | Análisis técnico y diseño UI/UX | 2 semanas
+2 | Módulo web principal (dashboard + gestión) | 4 semanas
+3 | Integración con Microsoft Dynamics | 4 semanas
+4 | SMS + edición de datos | 3 semanas
+5 | App móvil para choferes | 4 semanas
+6 | Pruebas finales, ajustes y capacitación | 3 semanas
+
+
+<hr>
+<p><strong>5. Inversión Total</strong></p>
+<h3><strong>EUR 19,800</strong></h3>
+<p><strong>Distribución de pagos:</strong></p>
+<ul>
+<li>
+<p><strong>Anticipo (30%)</strong>: EUR 5,940</p>
+</li>
+<li>
+<p><strong>Pago tras Fase 2 (25%)</strong>: EUR 4,950</p>
+</li>
+<li>
+<p><strong>Pago tras Fase 4 (25%)</strong>: EUR 4,950</p>
+</li>
+<li>
+<p><strong>Entrega final (20%)</strong>: EUR 3,960</p>
+</li>
+</ul>
+<hr>
+<p><strong>6. Entregables</strong></p>
+<ul>
+<li>
+<p>Plataforma web lista para producción.</p>
+</li>
+<li>
+<p>App móvil funcional publicada en Android e iOS.</p>
+</li>
+<li>
+<p>Integración completa con Microsoft Dynamics.</p>
+</li>
+<li>
+<p>Módulo de SMS activo y operativo.</p>
+</li>
+<li>
+<p>Documentación técnica y manual de usuario.</p>
+</li>
+<li>
+<p>Capacitación al personal designado.</p>
+</li>
+<li>
+<p>Código fuente alojado en repositorio privado.</p>
+</li>
+</ul>
+<hr>
+<p><strong>7. Requisitos del Cliente</strong></p>
+<ul>
+<li>
+<p>Acceso a entorno de prueba de Microsoft Dynamics y APIs correspondientes.</p>
+</li>
+<li>
+<p>Definición del proveedor de SMS.</p>
+</li>
+<li>
+<p>Definición de responsables de pruebas y validación.</p>
+</li>
+<li>
+<p>Acceso a dispositivos para pruebas de app móvil.</p>
+</li>
+</ul>
+<hr>
+<p><strong>8. Contacto</strong></p>
+<ul>
+<li>
+<p>Roy Ruddy Paz Demiquel</p>
+</li>
+<li>
+<p>📧 <a href="mailto:ruddypazd@gmail.com">ruddypazd@gmail.com</a></p>
+</li>
+<li>
+<p>📱 +591 75666929</p>
+</li>
+<li>
+<p>🌐 <a href="https://servisofts.com/">https://servisofts.com</a></p>
+</li>
+</ul>
+<hr>
+<p>¿Quieres que te lo prepare como <strong>PDF con branding y listo para enviar a Hijolusa</strong>?</p></body></html>Entendido, gracias por la aclaración. A continuación te presento la **versión limpia y final** de la propuesta **para Hijolusa**, **sin ninguna mención a Sigestran**, y con **Microsoft Dynamics como único sistema ERP de integración**.
+
+---
+
+### **Propuesta Integral de Plataforma de Gestión de Transporte + App Móvil para Choferes**
+
+---
+
+**1. Introducción**
+
+Servisofts Srl. presenta esta propuesta para el desarrollo de una **plataforma web de gestión logística (Control Tower)** y una **app móvil para choferes**, con funcionalidades de rastreo, edición de datos, integración con Microsoft Dynamics y envío de notificaciones por SMS. Esta solución está orientada a mejorar la trazabilidad, control y eficiencia en las operaciones logísticas de **Hijolusa**.
+
+---
+
+**2. Alcance del Proyecto**
+
+---
+
+**2.1. Plataforma Web (Control Tower)**  
+- Dashboard general con estado de expediciones en tiempo real.  
+- Visualización en mapas de origen, destino, ruta y ubicación actual.  
+- Gestión de transportistas, conductores, tractoras y remolques.  
+- Módulo de incidencias con clasificación y seguimiento.  
+- Edición de datos logísticos con historial.  
+- Alertas visuales por tiempos de carga/descarga.  
+- Control de acceso y permisos por usuario y rol.
+
+---
+
+**2.2. Integración con Microsoft Dynamics 365**  
+- Interfaz directa con el ERP para consultar y actualizar información de órdenes, estados y recursos.  
+- Conexión mediante API REST o DataVerse según disponibilidad.  
+- Mecanismos de validación, logging y reintento ante errores.  
+- Procesamiento de eventos en tiempo real o por lotes.
+
+---
+
+**2.3. Envío de SMS Automáticos**  
+- Configuración de plantillas de mensaje por tipo de evento (carga, descarga, retraso, incidencia).  
+- Conexión con proveedores como Twilio, Nexmo o alternativa local.  
+- Registro de mensajes enviados y su estado.
+
+---
+
+**2.4. App Móvil para Choferes (Android/iOS)**  
+- Rastreo GPS en segundo plano con intervalos configurables.  
+- Inicio y cierre de jornada.  
+- Envío de entregas, fotos y comentarios.  
+- Registro de incidencias desde el móvil con ubicación y evidencia.  
+- Recepción de instrucciones y mensajes desde la plataforma.  
+- Diseño optimizado para mínima interacción durante la conducción.
+
+---
+
+**2.5. Integración con Sistemas GPS Externos (Opcional)**  
+- Compatible con sistemas como Fieldeas, Gesinflot u otros mediante API.  
+- Visualización en el dashboard central si se autoriza conexión.  
+- Fase inicial de análisis de compatibilidad incluida.
+
+---
+
+**3. Metodología**
+
+- Enfoque ágil con entregas funcionales cada 2 semanas.  
+- Validación continua con el equipo de Hijolusa.  
+- Documentación completa y acompañamiento en pruebas.
+
+---
+
+**4. Cronograma Estimado**
+
+Duración total: **20 semanas**
+
+| Fase | Actividad | Duración |
+|------|-----------|----------|
+| 1 | Análisis técnico y diseño UI/UX | 2 semanas |
+| 2 | Módulo web principal (dashboard + gestión) | 4 semanas |
+| 3 | Integración con Microsoft Dynamics | 4 semanas |
+| 4 | SMS + edición de datos | 3 semanas |
+| 5 | App móvil para choferes | 4 semanas |
+| 6 | Pruebas finales, ajustes y capacitación | 3 semanas |
+
+---
+
+**5. Inversión Total**
+
+### **EUR 19,800**
+
+**Distribución de pagos:**
+
+- **Anticipo (30%)**: EUR 5,940  
+- **Pago tras Fase 2 (25%)**: EUR 4,950  
+- **Pago tras Fase 4 (25%)**: EUR 4,950  
+- **Entrega final (20%)**: EUR 3,960
+
+---
+
+**6. Entregables**
+
+- Plataforma web lista para producción.  
+- App móvil funcional publicada en Android e iOS.  
+- Integración completa con Microsoft Dynamics.  
+- Módulo de SMS activo y operativo.  
+- Documentación técnica y manual de usuario.  
+- Capacitación al personal designado.  
+- Código fuente alojado en repositorio privado.
+
+---
+
+**7. Requisitos del Cliente**
+
+- Acceso a entorno de prueba de Microsoft Dynamics y APIs correspondientes.  
+- Definición del proveedor de SMS.  
+- Definición de responsables de pruebas y validación.  
+- Acceso a dispositivos para pruebas de app móvil.
+
+---
+
+**8. Contacto**
+
+- Roy Ruddy Paz Demiquel  
+- 📧 [ruddypazd@gmail.com](mailto:ruddypazd@gmail.com)  
+- 📱 +591 75666929  
+- 🌐 https://servisofts.com/  
+
 
 ## SITIO WEB
 
