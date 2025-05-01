@@ -316,17 +316,6 @@ Duración total: **20 semanas**
 - Definición del proveedor de SMS.  
 - Definición de responsables de pruebas y validación.  
 - Acceso a dispositivos para pruebas de app móvil.
-
----
-
-**8. Contacto**
-
-- Roy Ruddy Paz Demiquel  
-- 📧 [ruddypazd@gmail.com](mailto:ruddypazd@gmail.com)  
-- 📱 +591 75666929  
-- 🌐 https://servisofts.com/  
-
-
 ## SITIO WEB
 
 <img src="https://github.com/user-attachments/assets/1efc8427-d312-48cf-ac69-a0fd5e7d64fa" alt="Descripción"  height=" 727" width="360"/>
@@ -341,6 +330,18 @@ Duración total: **20 semanas**
 
 
 <img src="https://github.com/user-attachments/assets/4b17b7ab-243b-4f70-8df7-d1a221c0a5bf" alt="Descripción"  height=" 727" width="360"/> <img src="https://github.com/user-attachments/assets/5837ee30-5593-4727-b380-7b5a1cbdc37c" alt="Descripción"  height=" 727" width="360"/>
+
+---
+
+**8. Contacto**
+
+- Roy Ruddy Paz Demiquel  
+- 📧 [ruddypazd@gmail.com](mailto:ruddypazd@gmail.com)  
+- 📱 +591 75666929  
+- 🌐 https://servisofts.com/  
+
+
+
 
 
 
