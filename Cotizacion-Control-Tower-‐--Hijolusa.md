@@ -59,6 +59,13 @@ Servisofts Srl. presenta esta propuesta para el desarrollo de una **plataforma w
 
 ---
 
+
+**2.6. Calendario de eventos**  
+- Creacion de eventos en el calendario.  
+- Notificacion de eventos proximos.  
+- Integracion con google Calendar.
+
+---
 **3. Metodología**
 
 - Enfoque ágil con entregas funcionales cada 2 semanas.  
