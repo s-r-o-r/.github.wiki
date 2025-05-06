@@ -91,14 +91,14 @@ Duración total: **20 semanas**
 
 **5. Inversión Total**
 
-### **EUR 19,800**
+### **EUR 14,000**
 
 **Distribución de pagos:**
 
-- **Anticipo (30%)**: EUR 5,940  
-- **Pago tras Fase 2 (25%)**: EUR 4,950  
-- **Pago tras Fase 4 (25%)**: EUR 4,950  
-- **Entrega final (20%)**: EUR 3,960
+- **Anticipo (30%)**: EUR 4,000  
+- **Pago tras Fase 2 (25%)**: EUR 3,000  
+- **Pago tras Fase 4 (25%)**: EUR 3,000  
+- **Entrega final (20%)**: EUR 4,000
 
 ---
 
