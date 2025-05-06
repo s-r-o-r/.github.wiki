@@ -116,11 +116,12 @@ Duración total: **20 semanas**
 
 **8. SITIO WEB**
 
-<img src="https://github.com/user-attachments/assets/1efc8427-d312-48cf-ac69-a0fd5e7d64fa" alt="Descripción"  height=" 727" width="360"/>
-<img src="https://github.com/user-attachments/assets/462d5aad-6bf2-4aa2-be1f-5cb08b7477f8" alt="Descripción"  height=" 727" width="360"/>
-<img src="https://github.com/user-attachments/assets/4cfa94f5-713b-4a1b-a8ce-1bda81321622" alt="Descripción"  height=" 727" width="360"/>
-![tabla hijolusa](https://github.com/user-attachments/assets/12de257f-5ee5-47d5-844b-2baa163cb3fb)
+<img src="https://github.com/user-attachments/assets/1efc8427-d312-48cf-ac69-a0fd5e7d64fa" alt="Descripción"  height=" 727" width="360"/>                                          
+<img src="https://github.com/user-attachments/assets/462d5aad-6bf2-4aa2-be1f-5cb08b7477f8" alt="Descripción"  height=" 727" width="360"/>          
+<img src="https://github.com/user-attachments/assets/4cfa94f5-713b-4a1b-a8ce-1bda81321622" alt="Descripción"  height=" 727" width="360"/>             
 
+
+![tablahijolusa](https://github.com/user-attachments/assets/a23e0c96-4787-47c7-a6c1-26b3e216791e)
 
 
 
