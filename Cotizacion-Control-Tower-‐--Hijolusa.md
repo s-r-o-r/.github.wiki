@@ -95,10 +95,10 @@ Duración total: **20 semanas**
 
 **Distribución de pagos:**
 
-- **Anticipo (30%)**: EUR 4,000  
-- **Pago tras Fase 2 (25%)**: EUR 3,000  
-- **Pago tras Fase 4 (25%)**: EUR 3,000  
-- **Entrega final (20%)**: EUR 4,000
+- **Anticipo (28.5%)**: EUR 4,000  
+- **Pago tras Fase 2 (21.5%)**: EUR 3,000  
+- **Pago tras Fase 4 (21.5%)**: EUR 3,000  
+- **Entrega final (28.5%)**: EUR 4,000
 
 ---
 
