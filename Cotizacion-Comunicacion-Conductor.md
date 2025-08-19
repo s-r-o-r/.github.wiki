@@ -57,6 +57,9 @@ No incluye:
 - Entrada: la Control Tower envía expedición, chofer, cliente, origen, destino y fechas previstas.
 - Salida: devolvemos los hitos confirmados (hora prevista/real), estado del contacto y si fue necesaria intervención de un gestor.
 - Se evitan duplicados y se conserva historial para auditoría.
+- Instalacion, configuracion y capacitacion en N8n.
+<img width="1538" height="514" alt="image" src="https://github.com/user-attachments/assets/59ae2423-77e1-4742-923a-b14c5c0e10f0" />
+
 
 7) Información que se guarda
 - Intentos de contacto (canal, fecha, estado).
