@@ -132,3 +132,7 @@ Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 |whastsapp servisofts API (Opcional)|Configuracion e instalacion en los servidores de ror      | EUR 500 |
 |whastsapp Bussines Meta (Opcional)|Configuracion       | EUR 500 |
 |whastsapp Servisofts RPA (Opcional)|Configuracion       | EUR 500 |
+
+https://github.com/user-attachments/assets/f853e871-b46b-4d83-8144-4497b6546baf
+
+
