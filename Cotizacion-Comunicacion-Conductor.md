@@ -122,6 +122,12 @@ Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 |N8n                     |Instalacion y configuracion en los servidores de ror      | EUR 500 |
 |Vapi                     |Configuracion de prompt y webhook      | EUR 200 |
 |FreePBX                  |Configuracion e instalacion en los servidores de ror      | EUR 500 |
+
+
+### Es opcional uno de los siguientes wathsapp
+
+|Producto                |Descripcion               |Precio               |
+|------------------------|--------------------------|--------------------|
 |whastsapp servisofts API (Opcional)|Configuracion e instalacion en los servidores de ror      | EUR 500 |
 |whastsapp Bussines Meta (Opcional)|Configuracion       | EUR 500 |
 |whastsapp Servisofts RPA (Opcional)|Configuracion       | EUR 500 |
