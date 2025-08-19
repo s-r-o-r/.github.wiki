@@ -36,7 +36,10 @@ No incluye:
 - WhatsApp: n8n envía un mensaje por la API de Servisofts con plantillas aprobadas. El chofer responde con opciones o una hora. El sistema interpreta y confirma.
 - Registro: Cada respuesta se guarda en la Control Tower con fecha/hora, canal y nivel de confianza. Si no hay respuesta, se reintenta o se escala a un gestor humano.
 
-5) Reglas clave del flujo (basado en Imagen 1)
+5) Reglas clave del flujo 
+
+<img width="1104" height="588" alt="image" src="https://github.com/user-attachments/assets/fc016276-8ec7-4501-8e54-4aaebcc0ac71" />
+
 - Pre‑carga (sin señal 30 min antes):
   - Pregunta: “¿A qué hora tiene previsto llegar a la carga de [Info expedición]?”
   - Espera de respuesta: 15 minutos.
