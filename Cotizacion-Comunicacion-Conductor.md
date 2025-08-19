@@ -98,11 +98,18 @@ Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 |------------------------|--------------------------|---------------|
 |wpp.servisofts          |Integrador whatsapp       | free          |
 |N8n                     |Flujo de integracion general| free     |
+|⚠️                     |Existe posibilidad de baneo en masivos| free     |
 
-### En caso de querer la api oficcial de whatsapp Bussines
+
+### En caso de querer la api oficial de whatsapp Bussines
 
 |Producto                |Descripcion               |Precio         |
 |------------------------|--------------------------|---------------|
 |Whstasspp busines       |Integrador whatsapp       | XX/Ventana de contexto|
 
+#### Whatsapp RPA
 
+|Producto                |Descripcion               |Precio         |
+|------------------------|--------------------------|---------------|
+|wpp.servisofts RPA          |Integrador whatsapp RPA      | free          |
+|N8n                     |Flujo de integracion general| free     |
