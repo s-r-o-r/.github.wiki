@@ -57,11 +57,15 @@ No incluye:
 - Respuestas del chofer (hora, tipo de hito).
 - Quién capturó la información (IA o gestor) y comentarios relevantes.
 
-## 8) Guiones y plantillas (tono claro y cordial)
-- Voz:
+## 8) Guiones y plantillas 
+
+### Voz:
+  - COnfiguracion de Voz
+<img width="1098" height="770" alt="image" src="https://github.com/user-attachments/assets/115d87db-c58f-48b5-9f78-48bdd7fc654a" />
+
   - “Hola [nombre], soy el gestor de tráfico IA de ROR. Sobre la expedición [datos], ¿a qué hora tiene previsto llegar a la carga?”
   - Se confirma la hora entendida antes de guardar.
-- WhatsApp:
+### WhatsApp:
   - Mensaje de inicio con contexto de la expedición.
   - Respuestas rápidas: “Ahora”, “15 min”, “30 min”, “Otra hora” o formato HH:MM.
   - Instrucción de “STOP” para no recibir más.
@@ -88,9 +92,4 @@ Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 - Servidores existentes de ROR para n8n y almacenamiento.
 - Soporte y mantenimiento.
 
-## 12) Riesgos y mitigaciones
-- Plantillas de WhatsApp no aprobadas a tiempo: preparar variantes.
-- Baja respuesta del chofer: alternar canales y ajustar horarios.
-- Datos ambiguos (por ejemplo, formato de hora): confirmación automática y, si persiste, escalar a gestor.
-- Cambios de número del chofer: validaciones y actualizaciones periódicas desde la Control Tower.
 
