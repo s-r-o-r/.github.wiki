@@ -31,9 +31,10 @@ No incluye:
 - Cambios en GEsinflot o en apps móviles existentes.
 
 ## 4) Cómo funciona (alto nivel)
-- Disparadores: La Control Tower envía eventos (por ejemplo, “sin señal 30 minutos antes de la carga”).
+- Disparadores: La Control Tower envía eventos al flujo n8n (por ejemplo, “sin señal 30 minutos antes de la carga”).
+- Se configura el flujo n8n para recepcionar los eventos y realizar su respectivo procedimiento, a seleccion del cliente, ya sea llamada o mensaje de whatsapp.
 - Voz: Usamos vapi.ai para generar la llamada automática. La llamada sale por la central de ROR y el operador Orange hacia el chofer. La IA hace preguntas simples y confirma la hora entendida.
-- WhatsApp: n8n envía un mensaje por la API de Servisofts con plantillas aprobadas. El chofer responde con opciones o una hora. El sistema interpreta y confirma.
+- WhatsApp: n8n envía un mensaje por la API de Servisofts. El chofer responde con opciones o una hora. El sistema interpreta y confirma.
 - Registro: Cada respuesta se guarda en la Control Tower con fecha/hora, canal y nivel de confianza. Si no hay respuesta, se reintenta o se escala a un gestor humano.
 
 ## 5) Reglas clave del flujo 
