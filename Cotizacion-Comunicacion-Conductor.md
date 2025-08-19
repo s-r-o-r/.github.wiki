@@ -66,13 +66,7 @@ No incluye:
   - Respuestas rápidas: “Ahora”, “15 min”, “30 min”, “Otra hora” o formato HH:MM.
   - Instrucción de “STOP” para no recibir más.
 
-## 9) Privacidad y cumplimiento
-- Uso de datos limitado a la operación logística del viaje.
-- Mensajería proactiva de WhatsApp solo con plantillas aprobadas.
-- Se respeta el derecho del chofer a no continuar y se ofrecen canales de contacto alternativos.
-- Tiempos de conservación de datos definidos y revisables con ROR.
-
-## 10) Indicadores y alertas
+## 9) Indicadores y alertas
 - Tasa de contacto por canal.
 - Tiempo medio hasta confirmar cada hito.
 - Porcentaje de automatización vs. escalado.
@@ -80,21 +74,21 @@ No incluye:
 - Alertas por fallas de llamadas o bloqueos de plantillas de WhatsApp.
 
 
-## 11) Cronograma estimado
+## 10) Cronograma estimado
 - Diseño detallado: 1 semana.
 - Piloto con 50–500 expediciones: 2–3 semanas.
 - Primera versión productiva (MVP): 4–6 semanas.
 - Optimización y escalado: 2 semanas.
 Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 
-## 12) Costos operativos (referenciales, a definir con ROR)
+## 11) Costos operativos (referenciales, a definir con ROR)
 - Minutos de voz del operador de ROR (Orange).
 - Uso de vapi.ai (por minuto de llamada).
 - Conversaciones de WhatsApp Business (por categoría).
 - Servidores existentes de ROR para n8n y almacenamiento.
 - Soporte y mantenimiento.
 
-## 13) Riesgos y mitigaciones
+## 12) Riesgos y mitigaciones
 - Plantillas de WhatsApp no aprobadas a tiempo: preparar variantes.
 - Baja respuesta del chofer: alternar canales y ajustar horarios.
 - Datos ambiguos (por ejemplo, formato de hora): confirmación automática y, si persiste, escalar a gestor.
