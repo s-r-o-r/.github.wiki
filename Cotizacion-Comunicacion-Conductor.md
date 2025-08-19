@@ -133,6 +133,5 @@ Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 |whastsapp Bussines Meta (Opcional)|Configuracion       | EUR 500 |
 |whastsapp Servisofts RPA (Opcional)|Configuracion       | EUR 500 |
 
-https://github.com/user-attachments/assets/f853e871-b46b-4d83-8144-4497b6546baf
-
+![ezgif-85c7705c7cf9a1](https://github.com/user-attachments/assets/96307d37-145b-42c7-8db5-6632e4f46bd9)
 
