@@ -83,10 +83,26 @@ No incluye:
 Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 
 ## 11) Costos operativos (referenciales, a definir con ROR)
-- Minutos de voz del operador de ROR (Orange).
-- Uso de vapi.ai (por minuto de llamada).
-- Conversaciones de WhatsApp Business (por categoría).
-- Servidores existentes de ROR para n8n y almacenamiento.
-- Soporte y mantenimiento.
+
+#### LLamadas
+
+|Producto                |Descripcion               |Precio         |
+|------------------------|--------------------------|---------------|
+|Orange Operador de ROR  |LLamadas movil            | XX/minuto     |
+|Freepbx                 |Central de llamadas asterisk| free     |
+|Vapi.ai                 |Integrador y emulador de voz| XX/minuto     |
+
+#### Whatsapp
+
+|Producto                |Descripcion               |Precio         |
+|------------------------|--------------------------|---------------|
+|wpp.servisofts          |Integrador whatsapp       | free          |
+|N8n                     |Flujo de integracion general| free     |
+
+### En caso de optar poe whatsapp Bussines
+
+|Producto                |Descripcion               |Precio         |
+|------------------------|--------------------------|---------------|
+|Whstasspp busines       |Integrador whatsapp       | XX/Ventana de contexto|
 
 
