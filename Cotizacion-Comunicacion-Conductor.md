@@ -60,15 +60,12 @@ No incluye:
 ## 8) Guiones y plantillas 
 
 ### Voz:
-  - COnfiguracion de Voz
-<img width="1098" height="770" alt="image" src="https://github.com/user-attachments/assets/115d87db-c58f-48b5-9f78-48bdd7fc654a" />
+  - COnfiguracion avanzada de Voz usando 11labs
+  - Configuracion de plantilla parametrizable.
 
-  - “Hola [nombre], soy el gestor de tráfico IA de ROR. Sobre la expedición [datos], ¿a qué hora tiene previsto llegar a la carga?”
-  - Se confirma la hora entendida antes de guardar.
 ### WhatsApp:
-  - Mensaje de inicio con contexto de la expedición.
-  - Respuestas rápidas: “Ahora”, “15 min”, “30 min”, “Otra hora” o formato HH:MM.
-  - Instrucción de “STOP” para no recibir más.
+  - Configuracion de plantilla parametrizable.
+  - Reconocimiento de mensajes de texto, voz, imagenes, sticker y emojis.
 
 ## 9) Indicadores y alertas
 - Tasa de contacto por canal.
