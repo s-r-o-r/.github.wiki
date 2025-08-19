@@ -78,35 +78,24 @@ No incluye:
 - Costo por expedición contactada.
 - Alertas por fallas de llamadas o bloqueos de plantillas de WhatsApp.
 
-## 11) Continuidad del servicio
-- Diseño con reintentos y cambio de canal si falla el primero.
-- Posibilidad de operar con cuotas y prioridades en picos de demanda.
-- Procedimientos de respaldo y recuperación acordados con ROR.
 
-## 12) Cronograma estimado
+## 11) Cronograma estimado
 - Diseño detallado: 1 semana.
 - Piloto con 50–500 expediciones: 2–3 semanas.
 - Primera versión productiva (MVP): 4–6 semanas.
 - Optimización y escalado: 2 semanas.
 Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 
-## 13) Costos operativos (referenciales, a definir con ROR)
+## 12) Costos operativos (referenciales, a definir con ROR)
 - Minutos de voz del operador de ROR (Orange).
 - Uso de vapi.ai (por minuto de llamada).
 - Conversaciones de WhatsApp Business (por categoría).
 - Servidores existentes de ROR para n8n y almacenamiento.
 - Soporte y mantenimiento.
 
-## 14) Riesgos y mitigaciones
+## 13) Riesgos y mitigaciones
 - Plantillas de WhatsApp no aprobadas a tiempo: preparar variantes.
 - Baja respuesta del chofer: alternar canales y ajustar horarios.
 - Datos ambiguos (por ejemplo, formato de hora): confirmación automática y, si persiste, escalar a gestor.
 - Cambios de número del chofer: validaciones y actualizaciones periódicas desde la Control Tower.
 
-
-
-## 15) Próximos pasos
-1) Validar con ROR las preguntas, el tono y las plantillas iniciales.
-2) Habilitar accesos: telefonía de pruebas, sandbox de WhatsApp y endpoints de la Control Tower.
-3) Ejecutar piloto, medir KPIs y ajustar reglas.
-4) Aprobar el despliegue y plan de escalado.
