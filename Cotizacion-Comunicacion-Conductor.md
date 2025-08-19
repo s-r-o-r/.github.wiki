@@ -40,18 +40,8 @@ No incluye:
 
 <img width="1104" height="588" alt="image" src="https://github.com/user-attachments/assets/fc016276-8ec7-4501-8e54-4aaebcc0ac71" />
 
-- Pre‑carga (sin señal 30 min antes):
-  - Pregunta: “¿A qué hora tiene previsto llegar a la carga de [Info expedición]?”
-  - Espera de respuesta: 15 minutos.
-  - Reintentos: hasta 2 (configurable).
-  - Si no responde: se avisa al gestor.
-- Post‑carga:
-  - Pregunta: “¿A qué hora realizó la carga real?”
-  - Luego: “¿A qué hora prevé llegar a la descarga?”
-- Post‑descarga:
-  - Pregunta: “¿A qué hora realizó la descarga real?”
-- Tablas parametrizables:
-  - Horarios de contacto, cantidad y espaciado de reintentos, idioma/tono, y orden de canales (por ejemplo, WhatsApp → Voz → Gestor).
+
+- Flujo parametrizable, El flujo podra ser parametrizado mendiante N8n, en el cual se podra escojer llamadas o mensajes de texto en el orden y horario necesario.
 
 6) Integración con Control Tower
 - Entrada: la Control Tower envía expedición, chofer, cliente, origen, destino y fechas previstas.
