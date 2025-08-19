@@ -1,4 +1,4 @@
-# Propuesta formal (versión simplificada)
+# Propuesta formal
 Solución mixta de llamadas y WhatsApp con IA para capturar hitos de carga/descarga en camiones sin GEsinflot
 
 Autor: Servisofts SRL  
