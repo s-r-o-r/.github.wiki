@@ -113,3 +113,15 @@ Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 |------------------------|--------------------------|---------------|
 |wpp.servisofts RPA          |Integrador whatsapp RPA      | free          |
 |N8n                     |Flujo de integracion general| free     |
+
+
+## 12) Costos de desarrollo e implementacion
+
+|Producto                |Descripcion               |Precio               |
+|------------------------|--------------------------|--------------------|
+|N8n                     |Instalacion y configuracion en los servidores de ror      | EUR 500 |
+|Vapi                     |Configuracion de prompt y webhook      | EUR 200 |
+|FreePBX                  |Configuracion e instalacion en los servidores de ror      | EUR 500 |
+|whastsapp servisofts API (Opcional)|Configuracion e instalacion en los servidores de ror      | EUR 500 |
+|whastsapp Bussines Meta (Opcional)|Configuracion       | EUR 500 |
+|whastsapp Servisofts RPA (Opcional)|Configuracion       | EUR 500 |
