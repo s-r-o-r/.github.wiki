@@ -24,7 +24,7 @@ Incluye:
 - Integración con la telefonía de ROR (Orange) mediante la central telefónica de ROR (FreePBX/Asterisk).
 - Orquestación de mensajes con n8n en servidores de ROR y API de Servisofts para WhatsApp.
 - Conectores con Control Tower para enviar/recibir información de expediciones y guardar los hitos.
-- Tablas de parametrización (reintentos, horarios, plantillas, SLA).
+- Tablas de parametrización (reintentos, horarios, plantillas).
 - Tableros de indicadores y alertas.
 No incluye:
 - Costos del operador telefónico, de WhatsApp Business o infraestructura adicional de ROR.
