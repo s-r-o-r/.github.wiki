@@ -56,7 +56,7 @@ No incluye:
 - Salida: checklist validado, incidencias y siniestros con evidencias.
 - Conservación de historial y auditoría completa.
 - Configuración de reglas en tabla parametrizable (ej. frecuencia de checklist, fotos obligatorias, campos requeridos).
-<img width="1254" height="841" alt="image" src="https://github.com/user-attachments/assets/3a3e4b53-57da-4e13-91cf-905ce76a3a79" />
+
 
 
 ## 7) Información que se guarda
@@ -97,3 +97,9 @@ No incluye:
 | 7  | Integración con Control Tower               | Conectores de entrada y salida, sincronización con expediciones             |                   |
 | 8  | Pruebas piloto y ajustes                    | Implementación piloto, pruebas funcionales y corrección de errores          | 4 Semanas                  |
 | **Total aproximado** |                           |                                                                             | **3.000 EUR**      |
+<img width="436" height="852" alt="00-login-4" src="https://github.com/user-attachments/assets/f74584f4-cd1a-4e03-9ef2-dd15a1313582" />
+<img width="436" height="852" alt="00-login-3" src="https://github.com/user-attachments/assets/ac34fe2b-e195-406d-88fc-d3550b9be7bd" />
+<img width="436" height="852" alt="00-login-2" src="https://github.com/user-attachments/assets/48ed1334-e0a1-4822-9927-1edfdda5f6e1" />
+<img width="436" height="852" alt="00-login-1" src="https://github.com/user-attachments/assets/83590419-5b29-4a9c-92be-9d548ceca2c0" />
+<img width="436" height="852" alt="00-login" src="https://github.com/user-attachments/assets/02c72668-e685-48d1-a130-50a684c2332d" />
+
