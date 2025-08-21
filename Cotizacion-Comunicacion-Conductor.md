@@ -77,10 +77,10 @@ No incluye:
 
 ## 10) Cronograma estimado
 - Diseño detallado: 1 semana.
-- Piloto con 50–500 expediciones: 2–3 semanas.
-- Primera versión productiva (MVP): 4–6 semanas.
+- Piloto con algunas expediciones: 2–3 semanas.
+- Primera versión productiva: 4–6 semanas.
 - Optimización y escalado: 2 semanas.
-Tiempo total: 7–12 semanas (según aprobaciones y accesos).
+Tiempo total: 8–12 semanas (según aprobaciones y accesos).
 
 
 
