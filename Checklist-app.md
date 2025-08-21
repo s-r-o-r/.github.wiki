@@ -1,105 +1,102 @@
 # Propuesta formal
-Solución Checklist app para capturar estado del chofer y camion.
+Solución Checklist app para capturar estado de la tractora, remolques y documentación del chofer.
 
 Autor: Servisofts SRL  
 Cliente: ROR (Organización ROR)  
-Proyecto: Control Tower – Check List
-Fecha: 2025-08-19
+Proyecto: Control Tower – Check List Integral  
+Fecha: 2025-08-21
 
 ## 1) Resumen ejecutivo
-Para los camiones que no cuentan con GEsinflot ni app, implementaremos un contacto proactivo al chofer por dos canales:
-- Llamadas telefónicas automatizadas con IA (voz).
-- Mensajes de WhatsApp con flujos guiados.
-El objetivo es confirmar hora prevista de llegada a carga, hora real de carga, ETA a descarga y hora real de descarga, siguiendo el flujo del diagrama (Imagen 1). Todo queda registrado en la Control Tower.
+La aplicación obligará al chofer a completar un **checklist digital** antes de continuar la expedición.  
+El flujo incluye selección de remolque(s), revisión de la tractora, fotografías obligatorias u opcionales y validación de documentación (permiso de circulación, tarjeta de transporte, etc.).  
+Además, se habilita la gestión de **incidencias en expediciones** y **siniestros de vehículos**, todo enlazado con la Control Tower para trazabilidad completa.
 
 ## 2) Objetivos
-- Cobertura de hitos operativos >95% incluyendo flota sin telemetría.
-- Confirmación de eventos en menos de 15 minutos promedio.
-- Automatizar >70% de los contactos, reduciendo carga del gestor.
-- Trazabilidad completa de intentos, respuestas y escalados.
+- Asegurar que **100% de las expediciones** inician con checklist validado.
+- Registrar estado de tractora y remolques con evidencia fotográfica.
+- Reducir riesgos de fallos mecánicos o sanciones por documentación vencida.
+- Unificar gestión de **incidencias de expedición** y **siniestros de vehículos** en una sola app.
 
 ## 3) Alcance
 Incluye:
-- Diseño de flujos de voz y WhatsApp con IA.
-- Integración con la telefonía de ROR (Orange) mediante la central telefónica de ROR (FreePBX/Asterisk).
-- Orquestación de mensajes con n8n en servidores de ROR y API de Servisofts para WhatsApp.
-- Conectores con Control Tower para enviar/recibir información de expediciones y guardar los hitos.
-- Tablas de parametrización (reintentos, horarios, plantillas).
-- Tableros de indicadores y alertas.
+- Desarrollo del módulo **Checklist digital** (tractora y remolques).
+- Parametrización de reglas de obligatoriedad (primer uso, cada 15 días, antes de expedición).
+- Captura de fotos y asociación automática al ítem checklist.
+- Validación de documentación obligatoria (circulación, transporte, licencias, tarjetas).
+- Registro de incidencias de expedición con fotos y comentarios.
+- Registro de siniestros de vehículo fuera de expedición.
+- Integración con Control Tower para trazabilidad y auditoría.
 No incluye:
-- Costos del operador telefónico, de WhatsApp Business o infraestructura adicional de ROR.
-- Cambios en GEsinflot o en apps móviles existentes.
+- Integración con sistemas externos de seguros.
+- Costos de almacenamiento en la nube fuera de ROR.
 
 ## 4) Cómo funciona (alto nivel)
-- Disparadores: La Control Tower envía eventos al flujo n8n (por ejemplo, “sin señal 30 minutos antes de la carga”).
-- Se configura el flujo n8n para recepcionar los eventos y realizar su respectivo procedimiento, a seleccion del cliente, ya sea llamada o mensaje de whatsapp.
-- Voz: Usamos vapi.ai para generar la llamada automática. La llamada sale por la central de ROR y el operador Orange hacia el chofer. La IA hace preguntas simples y confirma la hora entendida.
-- WhatsApp: n8n envía un mensaje por la API de Servisofts. El chofer responde con opciones o una hora. El sistema interpreta y confirma.
-- Registro: Cada respuesta se guarda en la Control Tower con fecha/hora, canal y nivel de confianza. Si no hay respuesta, se reintenta o se escala a un gestor humano.
+- **Inicio de expedición**: si el checklist no está realizado, aparece aviso y no se puede continuar hasta completarlo.
+- **Selección**: el chofer elige remolque asignado y accede a checklist de tractora y/o remolque(s).
+- **Checklist**:
+  - Ítems con opción de marcar “ok” o “incidencia”.
+  - Fotos asociadas automáticamente al ítem (ej. frontal, trasera, lateral, interior).
+  - Campo de observaciones/incidencias.
+- **Validación de documentación**: carga o confirmación de documentos (tarjetas, licencias, telepeajes, sellos).
+- **Confirmación**: al pulsar Aceptar, se inicia subida de fotos y datos al servidor.
+- **Incidencias**: desde la expedición se pueden detallar incidencias con tipo (mojada, volcada, no pedida, movida, otros), texto y fotos.
+- **Siniestros**: acceso independiente para registrar roturas o averías del vehículo no ligadas a expedición.
 
-## 5) Reglas clave del flujo 
-
-<img width="1104" height="588" alt="image" src="https://github.com/user-attachments/assets/fc016276-8ec7-4501-8e54-4aaebcc0ac71" />
-
-
-- Flujo parametrizable, El flujo podra ser parametrizado mendiante N8n, en el cual se podra escojer llamadas o mensajes de texto en el orden y horario necesario.
+## 5) Reglas clave del flujo
+- Checklist **obligatorio**: sin completarlo no se permite continuar expedición.
+- Si hay dos remolques, aparecen dos iconos (checklist por remolque).
+- Revisión:
+  - Primera vez que se engancha.
+  - Cada 15 días si no se ha soltado.
+- Fotos parametrizables: pueden ser obligatorias u opcionales.
+- Mensaje de espera hasta que se suban todas las fotos al servidor.
 
 ## 6) Integración con Control Tower
-- Entrada: la Control Tower envía expedición, chofer, cliente, origen, destino y fechas previstas.
-- Salida: devolvemos los hitos confirmados (hora prevista/real), estado del contacto y si fue necesaria intervención de un gestor.
-- Se evitan duplicados y se conserva historial para auditoría.
-- Instalacion, configuracion y capacitacion en N8n.
-<img width="1538" height="514" alt="image" src="https://github.com/user-attachments/assets/59ae2423-77e1-4742-923a-b14c5c0e10f0" />
-
+- Entrada: la Control Tower asigna expedición, conductor, matrícula y remolques.
+- Salida: checklist validado, incidencias y siniestros con evidencias.
+- Conservación de historial y auditoría completa.
+- Configuración de reglas en tabla parametrizable (ej. frecuencia de checklist, fotos obligatorias, campos requeridos).
 
 ## 7) Información que se guarda
-- Intentos de contacto (canal, fecha, estado).
-- Respuestas del chofer (hora, tipo de hito).
-- Quién capturó la información (IA o gestor) y comentarios relevantes.
+- Checklist completado (fecha, chofer, vehículo, remolques).
+- Ítems validados y fotos asociadas.
+- Documentación confirmada o pendiente.
+- Incidencias de expedición con fotos y descripción.
+- Siniestros de vehículos con evidencias.
+- Estado de sincronización (pendiente, enviado, confirmado).
 
-## 8) Guiones y plantillas 
-
-### Voz:
-  - COnfiguracion avanzada de Voz usando 11labs
-  - Configuracion de plantilla parametrizable.
-
-### WhatsApp:
-  - Configuracion de plantilla parametrizable.
-  - Reconocimiento de mensajes de texto, voz, imagenes, sticker y emojis.
+## 8) Guiones y plantillas
+- **Checklist tractora y remolque**: ítems definidos por ROR y configurables en tabla de parámetros.
+- **Documentación**: plantillas de validación por tipo (tarjeta transporte, licencia comunitaria, tarjetas de combustible).
+- **Incidencias**: desplegable parametrizable y campo de texto libre.
+- **Siniestros**: formulario estándar con fotos.
 
 ## 9) Indicadores y alertas
-- Tasa de contacto por canal.
-- Tiempo medio hasta confirmar cada hito.
-- Porcentaje de automatización vs. escalado.
-- Costo por expedición contactada.
-- Alertas por fallas de llamadas o bloqueos de plantillas de WhatsApp.
-
+- % expediciones con checklist completado en tiempo.
+- Nº de incidencias por tipo y vehículo.
+- Tiempo medio de carga de checklist (desde inicio hasta confirmación).
+- Alertas por documentación vencida.
+- Alertas por checklist no realizado.
 
 ## 10) Cronograma estimado
-- Diseño detallado: 1 semana.
-- Piloto con algunas expediciones: 2–3 semanas.
-- Primera versión productiva: 4–6 semanas.
-- Optimización y escalado: 2 semanas.
-Tiempo total: 8–12 semanas (según aprobaciones y accesos).
+- Diseño y parametrización: 1 semana.
+- Desarrollo checklist tractora/remolque: 3 semanas.
+- Desarrollo módulo incidencias y siniestros: 2 semanas.
+- Integración con Control Tower: 2 semanas.
+- Piloto en flota seleccionada: 2 semanas.
+- Ajustes y despliegue productivo: 2 semanas.  
+**Tiempo total: 10–12 semanas.**
 
+## 11) Costo de desarrollo e implementación
 
-
-
-## 11) Costo de desarrollo e implementacion
-
-| Nº                   | Concepto                               | Descripción                                                                              | Estimado (Semanas)       |
-| -------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------ |
-| 1                    | Instalación de n8n en servidores       | Configuración del servidor, instalación de n8n, pruebas básicas de workflows             |                 |
-| 2                    | Creación de agente de texto            | Diseño y desarrollo del agente conversacional de texto, entrenamiento inicial            |                 |
-| 3                    | Creación de API y herramientas         | Desarrollo de API y herramientas internas para que el agente se comunique con el sistema |                |
-| 4                    | Configuración de API de WhatsApp       | Integración oficial de WhatsApp Business API con el agente                               |                 |
-| 5                    | Configuración de dispositivos WhatsApp | Configuración de dispositivos físicos o virtuales para pruebas de WhatsApp               |                 |
-| 6                    | Creación del agente de voz             | Desarrollo del agente de voz, integrando TTS y STT, pruebas iniciales                    |                |
-| 7                    | Configuración de FreePBX               | Instalación y configuración de FreePBX para manejar llamadas SIP                         |                 |
-| 8                    | Configuración de SIP con Orange        | Registro y pruebas de línea SIP con proveedor Orange                                     |                 |
-| 9                    | Integración SIP con FreePBX y VAPI     | Conexión del SIP al FreePBX y al sistema de VAPI para automatización de llamadas         |                 |
-| 10                   | Presupuesto para pruebas y corrección  | Pruebas funcionales, ajustes, corrección de errores y optimización                       |                 |
-| *Total aproximado* |                                        |                                                                                          | **EUR 7.500** |
-
-![ezgif-85c7705c7cf9a1](https://github.com/user-attachments/assets/96307d37-145b-42c7-8db5-6632e4f46bd9)
-
+| Nº | Concepto                                    | Descripción                                                                 | Estimado (Semanas) |
+|----|---------------------------------------------|-----------------------------------------------------------------------------|--------------------|
+| 1  | Diseño y parametrización inicial            | Definición de ítems, tablas de configuración y reglas                       | 1                  |
+| 2  | Desarrollo checklist tractora/remolque      | Implementación de flujo checklist, selección de remolque y validaciones     | 3                  |
+| 3  | Módulo de documentación                     | Validación y registro de documentos obligatorios                            | 1                  |
+| 4  | Captura y gestión de fotos                  | Implementación de evidencias fotográficas y asociación automática           | 1                  |
+| 5  | Módulo incidencias de expedición            | Registro, clasificación y evidencias de incidencias                         | 2                  |
+| 6  | Módulo siniestros                           | Registro independiente de averías o roturas del vehículo                    | 1                  |
+| 7  | Integración con Control Tower               | Conectores de entrada y salida, sincronización con expediciones             | 2                  |
+| 8  | Pruebas piloto y ajustes                    | Implementación piloto, pruebas funcionales y corrección de errores          | 2                  |
+| **Total aproximado** |                           |                                                                             | **EUR 8.500**      |
