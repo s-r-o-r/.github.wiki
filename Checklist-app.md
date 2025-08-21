@@ -81,13 +81,8 @@ No incluye:
 - Alertas por checklist no realizado.
 
 ## 10) Cronograma estimado
-- Diseño y parametrización: 1 semana.
-- Desarrollo checklist tractora/remolque: 3 semanas.
-- Desarrollo módulo incidencias y siniestros: 2 semanas.
-- Integración con Control Tower: 2 semanas.
-- Piloto en flota seleccionada: 2 semanas.
-- Ajustes y despliegue productivo: 2 semanas.  
-**Tiempo total: 10–12 semanas.**
+
+**Tiempo total: 4 semanas.**
 
 ## 11) Costo de desarrollo e implementación
 
