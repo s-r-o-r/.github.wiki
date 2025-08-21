@@ -56,6 +56,8 @@ No incluye:
 - Salida: checklist validado, incidencias y siniestros con evidencias.
 - Conservación de historial y auditoría completa.
 - Configuración de reglas en tabla parametrizable (ej. frecuencia de checklist, fotos obligatorias, campos requeridos).
+<img width="1254" height="841" alt="image" src="https://github.com/user-attachments/assets/3a3e4b53-57da-4e13-91cf-905ce76a3a79" />
+
 
 ## 7) Información que se guarda
 - Checklist completado (fecha, chofer, vehículo, remolques).
