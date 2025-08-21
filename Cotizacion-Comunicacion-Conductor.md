@@ -2,7 +2,7 @@
 Solución mixta de llamadas y WhatsApp con IA para capturar hitos de carga/descarga en camiones sin GEsinflot
 
 Autor: Servisofts SRL  
-Cliente: ROR (Organización ROR)  https://github.com/s-r-o-r/.github/wiki/Cotizacion-Comunicacion-Conductor/_edit
+Cliente: ROR (Organización ROR)  
 Proyecto: Control Tower – Captura de eventos por IA  
 Fecha: 2025-08-19
 
