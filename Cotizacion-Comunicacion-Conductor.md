@@ -87,7 +87,7 @@ Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 
 ## 11) Costo de desarrollo e implementacion
 
-| Nº                   | Concepto                               | Descripción                                                                              | Estimado (€)       |
+| Nº                   | Concepto                               | Descripción                                                                              | Estimado (Semanas)       |
 | -------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------ |
 | 1                    | Instalación de n8n en servidores       | Configuración del servidor, instalación de n8n, pruebas básicas de workflows             |                 |
 | 2                    | Creación de agente de texto            | Diseño y desarrollo del agente conversacional de texto, entrenamiento inicial            |                 |
