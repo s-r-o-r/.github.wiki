@@ -91,15 +91,15 @@ Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 | -------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------ |
 | 1                    | Instalación de n8n en servidores       | Configuración del servidor, instalación de n8n, pruebas básicas de workflows             | 500                |
 | 2                    | Creación de agente de texto            | Diseño y desarrollo del agente conversacional de texto, entrenamiento inicial            | 800                |
-| 3                    | Creación de API y herramientas         | Desarrollo de API y herramientas internas para que el agente se comunique con el sistema | 1000               |
-| 4                    | Configuración de API de WhatsApp       | Integración oficial de WhatsApp Business API con el agente                               | 600                |
-| 5                    | Configuración de dispositivos WhatsApp | Configuración de dispositivos físicos o virtuales para pruebas de WhatsApp               | 300                |
-| 6                    | Creación del agente de voz             | Desarrollo del agente de voz, integrando TTS y STT, pruebas iniciales                    | 1200               |
-| 7                    | Configuración de FreePBX               | Instalación y configuración de FreePBX para manejar llamadas SIP                         | 700                |
-| 8                    | Configuración de SIP con Orange        | Registro y pruebas de línea SIP con proveedor Orange                                     | 400                |
-| 9                    | Integración SIP con FreePBX y VAPI     | Conexión del SIP al FreePBX y al sistema de VAPI para automatización de llamadas         | 800                |
-| 10                   | Presupuesto para pruebas y corrección  | Pruebas funcionales, ajustes, corrección de errores y optimización                       | 800                |
-| *Total aproximado* |                                        |                                                                                          | **7.100** |
+|                     | Creación de API y herramientas         | Desarrollo de API y herramientas internas para que el agente se comunique con el sistema |                |
+|                     | Configuración de API de WhatsApp       | Integración oficial de WhatsApp Business API con el agente                               |                 |
+|                     | Configuración de dispositivos WhatsApp | Configuración de dispositivos físicos o virtuales para pruebas de WhatsApp               |                 |
+|                     | Creación del agente de voz             | Desarrollo del agente de voz, integrando TTS y STT, pruebas iniciales                    |                |
+|                     | Configuración de FreePBX               | Instalación y configuración de FreePBX para manejar llamadas SIP                         |                 |
+|                     | Configuración de SIP con Orange        | Registro y pruebas de línea SIP con proveedor Orange                                     |                 |
+|                     | Integración SIP con FreePBX y VAPI     | Conexión del SIP al FreePBX y al sistema de VAPI para automatización de llamadas         |                 |
+|                    | Presupuesto para pruebas y corrección  | Pruebas funcionales, ajustes, corrección de errores y optimización                       |                 |
+| *Total aproximado* |                                        |                                                                                          | **7.500** |
 
 ![ezgif-85c7705c7cf9a1](https://github.com/user-attachments/assets/96307d37-145b-42c7-8db5-6632e4f46bd9)
 
