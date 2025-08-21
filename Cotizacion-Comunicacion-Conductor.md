@@ -99,7 +99,7 @@ Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 | 8                    | Configuración de SIP con Orange        | Registro y pruebas de línea SIP con proveedor Orange                                     |                 |
 | 9                    | Integración SIP con FreePBX y VAPI     | Conexión del SIP al FreePBX y al sistema de VAPI para automatización de llamadas         |                 |
 | 10                   | Presupuesto para pruebas y corrección  | Pruebas funcionales, ajustes, corrección de errores y optimización                       |                 |
-| *Total aproximado* |                                        |                                                                                          | **7.500** |
+| *Total aproximado* |                                        |                                                                                          | **EUR 7.500** |
 
 ![ezgif-85c7705c7cf9a1](https://github.com/user-attachments/assets/96307d37-145b-42c7-8db5-6632e4f46bd9)
 
