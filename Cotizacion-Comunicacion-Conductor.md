@@ -89,8 +89,8 @@ Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 
 | Nº                   | Concepto                               | Descripción                                                                              | Estimado (€)       |
 | -------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------ |
-| 1                    | Instalación de n8n en servidores       | Configuración del servidor, instalación de n8n, pruebas básicas de workflows             | 500                |
-| 2                    | Creación de agente de texto            | Diseño y desarrollo del agente conversacional de texto, entrenamiento inicial            | 800                |
+| 1                    | Instalación de n8n en servidores       | Configuración del servidor, instalación de n8n, pruebas básicas de workflows             |                 |
+| 2                    | Creación de agente de texto            | Diseño y desarrollo del agente conversacional de texto, entrenamiento inicial            |                 |
 |                     | Creación de API y herramientas         | Desarrollo de API y herramientas internas para que el agente se comunique con el sistema |                |
 |                     | Configuración de API de WhatsApp       | Integración oficial de WhatsApp Business API con el agente                               |                 |
 |                     | Configuración de dispositivos WhatsApp | Configuración de dispositivos físicos o virtuales para pruebas de WhatsApp               |                 |
