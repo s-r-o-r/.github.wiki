@@ -93,12 +93,12 @@ No incluye:
 
 | Nº | Concepto                                    | Descripción                                                                 | Estimado (Semanas) |
 |----|---------------------------------------------|-----------------------------------------------------------------------------|--------------------|
-| 1  | Diseño y parametrización inicial            | Definición de ítems, tablas de configuración y reglas                       | 1                  |
-| 2  | Desarrollo checklist tractora/remolque      | Implementación de flujo checklist, selección de remolque y validaciones     | 3                  |
-| 3  | Módulo de documentación                     | Validación y registro de documentos obligatorios                            | 1                  |
-| 4  | Captura y gestión de fotos                  | Implementación de evidencias fotográficas y asociación automática           | 1                  |
-| 5  | Módulo incidencias de expedición            | Registro, clasificación y evidencias de incidencias                         | 2                  |
-| 6  | Módulo siniestros                           | Registro independiente de averías o roturas del vehículo                    | 1                  |
-| 7  | Integración con Control Tower               | Conectores de entrada y salida, sincronización con expediciones             | 2                  |
-| 8  | Pruebas piloto y ajustes                    | Implementación piloto, pruebas funcionales y corrección de errores          | 2                  |
+| 1  | Diseño y parametrización inicial            | Definición de ítems, tablas de configuración y reglas                       |                   |
+| 2  | Desarrollo checklist tractora/remolque      | Implementación de flujo checklist, selección de remolque y validaciones     |                   |
+| 3  | Módulo de documentación                     | Validación y registro de documentos obligatorios                            |                   |
+| 4  | Captura y gestión de fotos                  | Implementación de evidencias fotográficas y asociación automática           |                   |
+| 5  | Módulo incidencias de expedición            | Registro, clasificación y evidencias de incidencias                         |                   |
+| 6  | Módulo siniestros                           | Registro independiente de averías o roturas del vehículo                    |                   |
+| 7  | Integración con Control Tower               | Conectores de entrada y salida, sincronización con expediciones             |                   |
+| 8  | Pruebas piloto y ajustes                    | Implementación piloto, pruebas funcionales y corrección de errores          | 4 Semanas                  |
 | **Total aproximado** |                           |                                                                             | ** 3000 EUR ???**      |
