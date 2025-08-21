@@ -101,4 +101,4 @@ No incluye:
 | 6  | Módulo siniestros                           | Registro independiente de averías o roturas del vehículo                    |                   |
 | 7  | Integración con Control Tower               | Conectores de entrada y salida, sincronización con expediciones             |                   |
 | 8  | Pruebas piloto y ajustes                    | Implementación piloto, pruebas funcionales y corrección de errores          | 4 Semanas                  |
-| **Total aproximado** |                           |                                                                             | ** 3000 EUR ???**      |
+| **Total aproximado** |                           |                                                                             | ** 3000 EUR **      |
