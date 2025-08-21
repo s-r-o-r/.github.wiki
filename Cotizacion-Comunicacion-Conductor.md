@@ -82,56 +82,24 @@ No incluye:
 - Optimización y escalado: 2 semanas.
 Tiempo total: 7–12 semanas (según aprobaciones y accesos).
 
-## 11) Costos operativos (referenciales, a definir con ROR)
-
-#### LLamadas
-
-|Producto                |Descripcion               |Precio         |
-|------------------------|--------------------------|---------------|
-|Orange Operador de ROR  |LLamadas movil            | XX/minuto     |
-|Freepbx                 |Central de llamadas asterisk| free     |
-|Vapi.ai                 |Integrador y emulador de voz| XX/minuto     |
-
-#### Whatsapp
-
-|Producto                |Descripcion               |Precio         |
-|------------------------|--------------------------|---------------|
-|wpp.servisofts          |Integrador whatsapp       | free          |
-|N8n                     |Flujo de integracion general| free     |
-|⚠️                     |Existe posibilidad de baneo en masivos| free     |
 
 
-### En caso de querer la api oficial de whatsapp Bussines
 
-|Producto                |Descripcion               |Precio         |
-|------------------------|--------------------------|---------------|
-|Whstasspp busines       |Integrador whatsapp       | XX/Ventana de contexto|
+## 11) Costo de desarrollo e implementacion
 
-#### Whatsapp RPA
-
-|Producto                |Descripcion               |Precio         |
-|------------------------|--------------------------|---------------|
-|wpp.servisofts RPA          |Integrador whatsapp RPA      | free          |
-|N8n                     |Flujo de integracion general| free     |
-
-
-## 12) Costos de desarrollo e implementacion
-
-|Producto                |Descripcion               |Precio               |
-|------------------------|--------------------------|--------------------|
-|N8n                     |Instalacion y configuracion en los servidores de ror      | EUR 500 |
-|Vapi                     |Configuracion de prompt y webhook      | EUR 200 |
-|FreePBX                  |Configuracion e instalacion en los servidores de ror      | EUR 500 |
-|Integracion telefonia IP (Orange)                  |Configuracion e instalacion en los servidores de ror      | EUR 500 |
-
-
-### Es opcional uno de los siguientes wathsapp
-
-|Producto                |Descripcion               |Precio               |
-|------------------------|--------------------------|--------------------|
-|whastsapp servisofts API (Opcional)|Configuracion e instalacion en los servidores de ror      | EUR 500 |
-|whastsapp Bussines Meta (Opcional)|Configuracion       | EUR 500 |
-|whastsapp Servisofts RPA (Opcional)|Configuracion       | EUR 500 |
+| Nº                   | Concepto                               | Descripción                                                                              | Estimado (€)       |
+| -------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------- | ------------------ |
+| 1                    | Instalación de n8n en servidores       | Configuración del servidor, instalación de n8n, pruebas básicas de workflows             | 500                |
+| 2                    | Creación de agente de texto            | Diseño y desarrollo del agente conversacional de texto, entrenamiento inicial            | 800                |
+| 3                    | Creación de API y herramientas         | Desarrollo de API y herramientas internas para que el agente se comunique con el sistema | 1000               |
+| 4                    | Configuración de API de WhatsApp       | Integración oficial de WhatsApp Business API con el agente                               | 600                |
+| 5                    | Configuración de dispositivos WhatsApp | Configuración de dispositivos físicos o virtuales para pruebas de WhatsApp               | 300                |
+| 6                    | Creación del agente de voz             | Desarrollo del agente de voz, integrando TTS y STT, pruebas iniciales                    | 1200               |
+| 7                    | Configuración de FreePBX               | Instalación y configuración de FreePBX para manejar llamadas SIP                         | 700                |
+| 8                    | Configuración de SIP con Orange        | Registro y pruebas de línea SIP con proveedor Orange                                     | 400                |
+| 9                    | Integración SIP con FreePBX y VAPI     | Conexión del SIP al FreePBX y al sistema de VAPI para automatización de llamadas         | 800                |
+| 10                   | Presupuesto para pruebas y corrección  | Pruebas funcionales, ajustes, corrección de errores y optimización                       | 800                |
+| *Total aproximado* |                                        |                                                                                          | **7.100** |
 
 ![ezgif-85c7705c7cf9a1](https://github.com/user-attachments/assets/96307d37-145b-42c7-8db5-6632e4f46bd9)
 
