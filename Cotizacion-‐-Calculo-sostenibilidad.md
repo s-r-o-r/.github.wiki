@@ -12,13 +12,13 @@ Integración de módulo para el cálculo de sostenibilidad en rutas de camiones 
 
 ## Alcance del Servicio
 
-- **Levantamiento de requisitos:** 4 horas
-- **Diseño de arquitectura e integración API:** 8 horas
-- **Desarrollo de módulo de cálculo:** 20 horas
-- **Integración con sistema Servisofts (API y base de datos):** 12 horas
-- **Pruebas funcionales y ajuste:** 8 horas
-- **Documentación técnica y manual de usuario:** 6 horas
-- **Capacitación básica a usuarios:** 4 horas
+- Levantamiento de requisitos
+- Diseño de arquitectura e integración API
+- Desarrollo de módulo de cálculo
+- Integración con sistema Servisofts (API y base de datos)
+- Pruebas funcionales y ajuste
+- Documentación técnica y manual de usuario
+- Capacitación básica a usuarios
 
 ---
 
