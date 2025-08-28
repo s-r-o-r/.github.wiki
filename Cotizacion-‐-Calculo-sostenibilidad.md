@@ -51,7 +51,6 @@ Integración de módulo para el cálculo de sostenibilidad en rutas de camiones 
 | Documentación y capacitación     |  10   |      40        |    400        |
 | **Total estimado**               |       |                |  **3040**     |
 
-*Los precios no incluyen impuestos. Pueden variar según requerimientos específicos.*
 
 ---
 
