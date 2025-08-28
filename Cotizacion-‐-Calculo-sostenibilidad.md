@@ -1,8 +1,6 @@
 # Cotización para Integración del Cálculo de Sostenibilidad en Rutas de Camiones  
 **Empresa:** Servisofts  
 **Fecha:** 28/08/2025  
-**Contacto:** [Nombre de contacto]  
-**Correo:** [email@servisofts.com]  
 
 ---
 
