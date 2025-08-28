@@ -42,14 +42,14 @@ Integración de módulo para el cálculo de sostenibilidad en rutas de camiones 
 
 ## Estimación de Costos
 
-| Tarea                           | Horas | Tarifa | Subtotal (USD) |
-|----------------------------------|-------|----------------|---------------|
-| Levantamiento de requisitos      |   4   |      45        |    180        |
-| Diseño de arquitectura           |   8   |      45        |    360        |
-| Desarrollo de módulo             |  20   |      55        |   1100        |
-| Integración y pruebas            |  20   |      50        |   1000        |
-| Documentación y capacitación     |  10   |      40        |    400        |
-| **Total estimado**               |       |                |  **3040**     |
+| Tarea                            | Subtotal (USD) |
+|----------------------------------|---------------|
+| Levantamiento de requisitos      |            |
+| Diseño de arquitectura           |            |
+| Desarrollo de módulo             |           |
+| Integración y pruebas            |           |
+| Documentación y capacitación     |            |
+| **Total estimado**               |  **3040**     |
 
 
 ---
