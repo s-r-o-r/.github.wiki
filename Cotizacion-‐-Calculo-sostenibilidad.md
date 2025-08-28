@@ -49,7 +49,7 @@ Integración de módulo para el cálculo de sostenibilidad en rutas de camiones 
 | Desarrollo de módulo             |           |
 | Integración y pruebas            |           |
 | Documentación y capacitación     |            |
-| **Total estimado**               |  ** EUR 4000,00**     |
+| **Total estimado**               |  * EUR 4000,00*     |
 
 
 ---
