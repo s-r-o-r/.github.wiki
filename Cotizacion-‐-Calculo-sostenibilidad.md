@@ -33,16 +33,16 @@ Integración de módulo para el cálculo de sostenibilidad en rutas de camiones 
 
 ## Tecnologías
 
-- Lenguaje: Python / Node.js / .NET (adaptable al stack de Servisofts)
+- Lenguaje: Python
 - API RESTful para integración
-- Base de datos relacional (SQL Server / PostgreSQL / MySQL)
-- Interfaz web para reportes
+- Base de datos relacional (PostgreSQL / MySQL)
+- Interfaz React Native para GUI
 
 ---
 
 ## Estimación de Costos
 
-| Tarea                           | Horas | Tarifa (USD/h) | Subtotal (USD) |
+| Tarea                           | Horas | Tarifa | Subtotal (USD) |
 |----------------------------------|-------|----------------|---------------|
 | Levantamiento de requisitos      |   4   |      45        |    180        |
 | Diseño de arquitectura           |   8   |      45        |    360        |
