@@ -107,7 +107,7 @@ Tiempo total: 8–12 semanas (según aprobaciones y accesos).
 |---|-----|-----|------|------|
 |1  |Inicio desarrollo| |EUR 2.500,00||
 |2  |Segundo pago| |EUR 2.500,00||
-|2  |Pago final| ||EUR 2.500,00|
+|2  |Pago final| |EUR 2.500,00||
 
 ![ezgif-85c7705c7cf9a1](https://github.com/user-attachments/assets/96307d37-145b-42c7-8db5-6632e4f46bd9)
 
